@@ -623,6 +623,41 @@ html[lang="en"] .state-pill {
   white-space: normal;
 }
 
+.summary-card > .summary-price-discount,
+.chart-tooltip-discount {
+  display: block;
+  min-width: 0;
+  color: var(--success);
+  font-size: 0.8em;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.summary-card > .summary-price-discount {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.chart-tooltip-discount {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.summary-price-discount-price,
+.summary-price-discount-date {
+  white-space: nowrap;
+}
+
+.summary-price-discount {
+  margin-top: 2px;
+}
+
+.chart-tooltip-discount {
+  margin-top: 2px;
+}
+
 .summary-size-card {
   display: grid;
   align-content: start;

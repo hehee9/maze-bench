@@ -8,8 +8,9 @@ import mimetypes
 import threading
 import time
 from dataclasses import asdict, dataclass, field
+from datetime import date
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple, Union
 from urllib.parse import quote
 
 import requests
@@ -29,10 +30,72 @@ class APIClientError(RuntimeError):
 
 
 @dataclass(frozen=True)
+class ModelDiscount:
+    input: Union[int, float]
+    output: Union[int, float]
+    start: str
+    end: str
+
+    @classmethod
+    def from_dict(cls, data: Any) -> "ModelDiscount":
+        if not isinstance(data, dict):
+            raise ValueError("pricing.discount must be an object")
+
+        required_fields = {"input", "output", "start", "end"}
+        if set(data) != required_fields:
+            raise ValueError(
+                "pricing.discount must contain exactly input, output, start, and end"
+            )
+
+        input_price = data["input"]
+        output_price = data["output"]
+        for field_name, value in (
+            ("input", input_price),
+            ("output", output_price),
+        ):
+            if isinstance(value, bool) or not isinstance(value, (int, float)):
+                raise ValueError(
+                    f"pricing.discount.{field_name} must be a non-negative number"
+                )
+            if value < 0 or (isinstance(value, float) and not math.isfinite(value)):
+                raise ValueError(
+                    f"pricing.discount.{field_name} must be finite and non-negative"
+                )
+
+        dates: Dict[str, date] = {}
+        for field_name in ("start", "end"):
+            value = data[field_name]
+            if not isinstance(value, str):
+                raise ValueError(f"pricing.discount.{field_name} must be a date string")
+            try:
+                parsed = date.fromisoformat(value)
+            except ValueError as error:
+                raise ValueError(
+                    f"pricing.discount.{field_name} must be a valid YYYY-MM-DD date"
+                ) from error
+            if parsed.isoformat() != value:
+                raise ValueError(
+                    f"pricing.discount.{field_name} must use YYYY-MM-DD format"
+                )
+            dates[field_name] = parsed
+
+        if dates["start"] > dates["end"]:
+            raise ValueError("pricing.discount.start must not be after end")
+
+        return cls(
+            input=input_price,
+            output=output_price,
+            start=data["start"],
+            end=data["end"],
+        )
+
+
+@dataclass(frozen=True)
 class ModelPricing:
     input_per_million: Optional[float] = None
     output_per_million: Optional[float] = None
     cached_input_per_million: Optional[float] = None
+    discount: Optional[ModelDiscount] = None
 
     @classmethod
     def from_dict(cls, data: Any) -> "ModelPricing":
@@ -47,7 +110,11 @@ class ModelPricing:
             raise ValueError(f"Unknown pricing fields: {', '.join(unknown)}")
 
         values: Dict[str, Optional[float]] = {}
-        for key in allowed:
+        for key in (
+            "input_per_million",
+            "output_per_million",
+            "cached_input_per_million",
+        ):
             value = data.get(key)
             if value is None:
                 values[key] = None
@@ -57,10 +124,18 @@ class ModelPricing:
             if not math.isfinite(value) or value < 0:
                 raise ValueError(f"pricing.{key} must be non-negative")
             values[key] = float(value)
-        return cls(**values)
+        discount = (
+            ModelDiscount.from_dict(data["discount"])
+            if "discount" in data
+            else None
+        )
+        return cls(**values, discount=discount)
 
-    def to_jsonable(self) -> Dict[str, Optional[float]]:
-        return asdict(self)
+    def to_jsonable(self) -> Dict[str, Any]:
+        data = asdict(self)
+        if self.discount is None:
+            data.pop("discount")
+        return data
 
 
 @dataclass(frozen=True)
@@ -179,7 +254,7 @@ class ModelConfig:
         data.pop("pricing")
         return data
 
-    def pricing_dict(self) -> Dict[str, Optional[float]]:
+    def pricing_dict(self) -> Dict[str, Any]:
         return self.pricing.to_jsonable()
 
 

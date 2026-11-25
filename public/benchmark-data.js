@@ -890,6 +890,74 @@
     ) / 1_000_000;
   }
 
+  /** @description 할인 단가와 ISO 날짜 범위를 검증해 정규화 */
+  function normalizePriceDiscount(discount) {
+    if (
+      !discount
+      || typeof discount !== "object"
+      || Array.isArray(discount)
+      || typeof discount.input !== "number"
+      || !Number.isFinite(discount.input)
+      || discount.input < 0
+      || typeof discount.output !== "number"
+      || !Number.isFinite(discount.output)
+      || discount.output < 0
+      || !_isStrictRealDate(discount.start)
+      || !_isStrictRealDate(discount.end)
+      || discount.start > discount.end
+    ) {
+      return null;
+    }
+    return {
+      input: discount.input,
+      output: discount.output,
+      start: discount.start,
+      end: discount.end,
+    };
+  }
+
+  /** @description 할인 기간의 오늘 날짜를 브라우저 현지 시간으로 판정 */
+  function getActivePriceDiscount(discount, now = new Date()) {
+    const normalized = normalizePriceDiscount(discount);
+    if (!normalized) {
+      return null;
+    }
+    const today = [
+      String(now.getFullYear()).padStart(4, "0"),
+      String(now.getMonth() + 1).padStart(2, "0"),
+      String(now.getDate()).padStart(2, "0"),
+    ].join("-");
+    return normalized.start <= today && today <= normalized.end
+      ? normalized
+      : null;
+  }
+
+  /** @description ISO 날짜를 월/일 표시로 변환 */
+  function formatDiscountEndDate(date) {
+    const [, month, day] = date.split("-");
+    return `${Number(month)}/${Number(day)}`;
+  }
+
+  /** @description YYYY-MM-DD 문자열이 실제 날짜인지 확인 */
+  function _isStrictRealDate(value) {
+    if (typeof value !== "string") {
+      return false;
+    }
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+    if (!match) {
+      return false;
+    }
+    const year = Number(match[1]);
+    const month = Number(match[2]);
+    const day = Number(match[3]);
+    const date = new Date(0);
+    date.setUTCHours(0, 0, 0, 0);
+    date.setUTCFullYear(year, month - 1, day);
+    return date.getUTCFullYear() === year
+      && date.getUTCMonth() === month - 1
+      && date.getUTCDate() === day;
+  }
+
   /** @description Format a benchmark score */
   function formatScore(value) {
     return Number.isFinite(value) ? value.toFixed(2) : "—";
@@ -1355,9 +1423,11 @@
     developerColor,
     displayModelName,
     formatCost,
+    formatDiscountEndDate,
     formatScore,
     formatSize,
     formatTokens,
+    getActivePriceDiscount,
     getMazes,
     getSizes,
     getTierConfig,
@@ -1369,6 +1439,7 @@
     mazeSize,
     modelDeveloper,
     modelKey,
+    normalizePriceDiscount,
     rankModels,
     rankModelDetailEntries,
     rankLeaderboardEntries,

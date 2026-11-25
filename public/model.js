@@ -49,6 +49,7 @@
     costValue: document.querySelector("#costValue"),
     costCard: document.querySelector(".summary-cost-card"),
     tokenPriceValue: document.querySelector("#tokenPriceValue"),
+    tokenPriceDiscount: document.querySelector("#tokenPriceDiscount"),
     tokenPriceCard: document.querySelector(".summary-price-card"),
     sizeSelect: document.querySelector("#sizeSelect"),
     resultTitle: document.querySelector("#resultTitle"),
@@ -275,6 +276,47 @@
   /** @description Return a readable model name */
   function _modelName(model) {
     return data.displayModelName(model);
+  }
+
+  /** @description 모델 정가와 활성 할인 단가를 요약 카드에 표시 */
+  function _renderTokenPrice(model) {
+    if (model) {
+      elements.tokenPriceValue.textContent = _t("model.price", {
+        input: data.formatCost(model.pricing?.input_per_million),
+        output: data.formatCost(model.pricing?.output_per_million),
+      });
+    }
+    const discount = model
+      ? data.getActivePriceDiscount(model.pricing?.discount)
+      : null;
+    if (!discount) {
+      elements.tokenPriceDiscount.hidden = true;
+      elements.tokenPriceDiscount.textContent = "";
+      elements.tokenPriceDiscount.removeAttribute("title");
+      return;
+    }
+    const values = {
+      input: `$${discount.input.toFixed(2)}`,
+      output: `$${discount.output.toFixed(2)}`,
+    };
+    const discountPrice = document.createElement("span");
+    discountPrice.className = "summary-price-discount-price";
+    discountPrice.textContent = _t("model.priceDiscount", values);
+    const discountEnd = document.createElement("span");
+    discountEnd.className = "summary-price-discount-date";
+    discountEnd.textContent = _t("model.priceDiscountEnd", {
+      end: data.formatDiscountEndDate(discount.end),
+    });
+    elements.tokenPriceDiscount.replaceChildren(
+      discountPrice,
+      document.createTextNode(" "),
+      discountEnd,
+    );
+    elements.tokenPriceDiscount.title = _t("model.priceDiscountTitle", {
+      start: discount.start,
+      end: discount.end,
+    });
+    elements.tokenPriceDiscount.hidden = false;
   }
 
   /** @description Return the largest sidebar width that preserves usable main content */
@@ -855,6 +897,7 @@
     const model = _selectedModel();
     if (!model) {
       _setModelDetailMode();
+      _renderTokenPrice(null);
       const emptyAnalytics = data.aggregateModelScores(
         [],
         null,
@@ -883,10 +926,7 @@
     if (state.payload.results.length === 0) {
       elements.scoreValue.textContent = "—";
       elements.costValue.textContent = "—";
-      elements.tokenPriceValue.textContent = _t("model.price", {
-        input: data.formatCost(model.pricing?.input_per_million),
-        output: data.formatCost(model.pricing?.output_per_million),
-      });
+      _renderTokenPrice(model);
       elements.sizeSelect.value = state.size;
       elements.resultBody.replaceChildren();
       elements.emptyState.hidden = false;
@@ -909,10 +949,7 @@
       cost: data.formatCost(modelEntry.cost),
       tokens: data.formatTokens(_totalTokens(modelEntry.stats.token_usage)),
     });
-    elements.tokenPriceValue.textContent = _t("model.price", {
-      input: data.formatCost(model.pricing?.input_per_million),
-      output: data.formatCost(model.pricing?.output_per_million),
-    });
+    _renderTokenPrice(model);
     elements.sizeSelect.value = state.size;
 
     // 새로 추가된 미로처럼 결과가 없는 미로도 행으로 표시

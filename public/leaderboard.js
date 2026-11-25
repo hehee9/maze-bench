@@ -496,7 +496,18 @@
       tooltip.style.top = `${Math.max(8, clientY - bounds.top - tooltip.offsetHeight - 10)}px`;
     };
     const show = (target, clientX, clientY) => {
-      tooltip.textContent = target.dataset.chartTooltip;
+      const discountLine = target.dataset.chartTooltipDiscount;
+      if (discountLine) {
+        const line = document.createElement("span");
+        line.className = "chart-tooltip-discount";
+        line.textContent = discountLine;
+        tooltip.replaceChildren(
+          document.createTextNode(target.dataset.chartTooltip),
+          line,
+        );
+      } else {
+        tooltip.textContent = target.dataset.chartTooltip;
+      }
       tooltip.hidden = false;
       position(clientX, clientY);
     };
@@ -1427,7 +1438,7 @@
       for (const entry of points) {
         const pointX = xPosition(entry.cost);
         const pointY = yPosition(entry.score);
-        const tooltip = (
+        const tooltipText = (
           `${_entryName(entry)} · `
           + `${_t("common.points", { score: data.formatScore(entry.score) })} · `
           + `${data.formatCost(entry.cost)}`
@@ -1435,6 +1446,19 @@
             ? ` · ${_t("leaderboard.aggregating")}`
             : "")
         );
+        const discount = data.getActivePriceDiscount(
+          entry.model.pricing?.discount,
+        );
+        const discountTooltip = discount
+          ? _t("leaderboard.salePrice", {
+            input: `$${discount.input.toFixed(2)}`,
+            output: `$${discount.output.toFixed(2)}`,
+            end: data.formatDiscountEndDate(discount.end),
+          })
+          : null;
+        const accessibleTooltip = discountTooltip
+          ? `${tooltipText} · ${discountTooltip}`
+          : tooltipText;
         const circleAttributes = {
           cx: pointX,
           cy: pointY,
@@ -1449,8 +1473,11 @@
           } : {}),
           tabindex: 0,
           role: "img",
-          "aria-label": tooltip,
-          "data-chart-tooltip": tooltip,
+          "aria-label": accessibleTooltip,
+          "data-chart-tooltip": tooltipText,
+          ...(discountTooltip ? {
+            "data-chart-tooltip-discount": discountTooltip,
+          } : {}),
           "data-model-highlight": _entryHighlight(entry),
         };
         if (entry.state === "partial") {
