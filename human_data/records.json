@@ -485954,6 +485954,120 @@
           "START_OUT"
         ]
       }
+    },
+    {
+      "sequence": 4030,
+      "attempt_id": "63b73793-e392-41c4-8a9f-8739e60f5bed",
+      "maze_id": "maze_06x06_opposite_03",
+      "tier": "1",
+      "actions": [
+        "S",
+        "L",
+        "S",
+        "R",
+        "S",
+        "R",
+        "R",
+        "S",
+        "R",
+        "S"
+      ],
+      "status": "collision",
+      "started_at": "2026-12-03T06:28:11.268Z",
+      "finished_at": "2026-12-03T06:28:51.792Z",
+      "scoring_result": {
+        "problem_id": "maze_06x06_opposite_03",
+        "success": false,
+        "death": true,
+        "death_reason": "collision at E11 ((0, 2)): S relative to facing N means N",
+        "first_invalid_action_index": 9,
+        "optimal_action_count": 9,
+        "actual_action_count": 9,
+        "remaining_action_count": 8,
+        "completion_ratio": 0.5294117647058824,
+        "efficiency_ratio": 0.5294117647058824,
+        "score": 28.027681660899656,
+        "final_event": "E11",
+        "final_cell": [
+          0,
+          2
+        ],
+        "final_facing": "N",
+        "actions_parsed": [
+          "S",
+          "L",
+          "S",
+          "R",
+          "S",
+          "R",
+          "R",
+          "S",
+          "R",
+          "S"
+        ],
+        "actions_executed": [
+          "S",
+          "L",
+          "S",
+          "R",
+          "S",
+          "R",
+          "R",
+          "S",
+          "R"
+        ],
+        "trajectory_events": [
+          "START_OUT",
+          "E24",
+          "E16",
+          "E11",
+          "E12",
+          "E13",
+          "E18",
+          "E17",
+          "E16",
+          "E11"
+        ],
+        "trajectory_cells": [
+          "START_OUT",
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
     }
   ]
 }
