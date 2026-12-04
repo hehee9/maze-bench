@@ -2,8 +2,8 @@
   "schema_version": 2,
   "scoring_version": 4,
   "status": "completed",
-  "expected_result_count": 1530,
-  "processed_result_count": 1530,
+  "expected_result_count": 1590,
+  "processed_result_count": 1590,
   "models": [
     {
       "name": "Claude Fable 5 (medium)",
@@ -7700,21 +7700,21 @@
       },
       "expected_count": 30,
       "processed_count": 30,
-      "api_success_count": 5,
-      "api_failure_count": 25,
-      "graded_count": 5,
+      "api_success_count": 10,
+      "api_failure_count": 20,
+      "graded_count": 10,
       "processing_rate": 1.0,
-      "api_success_rate": 0.16666666666666666,
-      "coverage": 0.16666666666666666,
-      "provisional_mean_score": 94.17777777777778,
+      "api_success_rate": 0.3333333333333333,
+      "coverage": 0.3333333333333333,
+      "provisional_mean_score": 95.79856630824372,
       "official_mean_score": null,
       "token_usage": {
         "totals": {
-          "input_tokens": 6970,
+          "input_tokens": 13940,
           "cached_input_tokens": 0,
-          "output_tokens": 79682,
-          "reasoning_tokens": 79580,
-          "total_tokens": 86652
+          "output_tokens": 166542,
+          "reasoning_tokens": 166329,
+          "total_tokens": 180482
         },
         "missing_counts": {
           "input_tokens": 0,
@@ -7728,21 +7728,21 @@
         "12x12": {
           "expected_count": 5,
           "processed_count": 5,
-          "api_success_count": 2,
-          "api_failure_count": 3,
-          "graded_count": 2,
+          "api_success_count": 4,
+          "api_failure_count": 1,
+          "graded_count": 4,
           "processing_rate": 1.0,
-          "api_success_rate": 0.4,
-          "coverage": 0.4,
-          "provisional_mean_score": 100.0,
+          "api_success_rate": 0.8,
+          "coverage": 0.8,
+          "provisional_mean_score": 96.7741935483871,
           "official_mean_score": null,
           "token_usage": {
             "totals": {
-              "input_tokens": 2788,
+              "input_tokens": 5576,
               "cached_input_tokens": 0,
-              "output_tokens": 31987,
-              "reasoning_tokens": 31937,
-              "total_tokens": 34775
+              "output_tokens": 71096,
+              "reasoning_tokens": 70995,
+              "total_tokens": 76672
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -7756,21 +7756,21 @@
         "15x15": {
           "expected_count": 5,
           "processed_count": 5,
-          "api_success_count": 1,
-          "api_failure_count": 4,
-          "graded_count": 1,
+          "api_success_count": 2,
+          "api_failure_count": 3,
+          "graded_count": 2,
           "processing_rate": 1.0,
-          "api_success_rate": 0.2,
-          "coverage": 0.2,
-          "provisional_mean_score": 70.88888888888889,
+          "api_success_rate": 0.4,
+          "coverage": 0.4,
+          "provisional_mean_score": 85.44444444444444,
           "official_mean_score": null,
           "token_usage": {
             "totals": {
-              "input_tokens": 1394,
+              "input_tokens": 2788,
               "cached_input_tokens": 0,
-              "output_tokens": 35482,
-              "reasoning_tokens": 35453,
-              "total_tokens": 36876
+              "output_tokens": 54979,
+              "reasoning_tokens": 54926,
+              "total_tokens": 57767
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -7784,21 +7784,21 @@
         "18x18": {
           "expected_count": 5,
           "processed_count": 5,
-          "api_success_count": 0,
-          "api_failure_count": 5,
-          "graded_count": 0,
+          "api_success_count": 1,
+          "api_failure_count": 4,
+          "graded_count": 1,
           "processing_rate": 1.0,
-          "api_success_rate": 0.0,
-          "coverage": 0.0,
-          "provisional_mean_score": null,
+          "api_success_rate": 0.2,
+          "coverage": 0.2,
+          "provisional_mean_score": 100.0,
           "official_mean_score": null,
           "token_usage": {
             "totals": {
-              "input_tokens": 0,
+              "input_tokens": 1394,
               "cached_input_tokens": 0,
-              "output_tokens": 0,
-              "reasoning_tokens": 0,
-              "total_tokens": 0
+              "output_tokens": 22198,
+              "reasoning_tokens": 22175,
+              "total_tokens": 23592
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -7840,21 +7840,21 @@
         "6x6": {
           "expected_count": 5,
           "processed_count": 5,
-          "api_success_count": 0,
-          "api_failure_count": 5,
-          "graded_count": 0,
+          "api_success_count": 1,
+          "api_failure_count": 4,
+          "graded_count": 1,
           "processing_rate": 1.0,
-          "api_success_rate": 0.0,
-          "coverage": 0.0,
-          "provisional_mean_score": null,
+          "api_success_rate": 0.2,
+          "coverage": 0.2,
+          "provisional_mean_score": 100.0,
           "official_mean_score": null,
           "token_usage": {
             "totals": {
-              "input_tokens": 0,
+              "input_tokens": 1394,
               "cached_input_tokens": 0,
-              "output_tokens": 0,
-              "reasoning_tokens": 0,
-              "total_tokens": 0
+              "output_tokens": 6056,
+              "reasoning_tokens": 6043,
+              "total_tokens": 7450
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9554,7 +9554,7 @@
     {
       "name": "MiniMax M3.1 Flash (medium)",
       "provider": "openai_chat",
-      "model_id": "minimax/minimax-m3",
+      "model_id": "minimax/minimax-m3.1-flash",
       "reasoning_label": "thinking",
       "pricing": {
         "input_per_million": 0.15,
@@ -9569,15 +9569,15 @@
       "processing_rate": 1.0,
       "api_success_rate": 1.0,
       "coverage": 1.0,
-      "provisional_mean_score": 4.466390799323692,
-      "official_mean_score": 4.466390799323692,
+      "provisional_mean_score": 25.284488236723384,
+      "official_mean_score": 25.284488236723384,
       "token_usage": {
         "totals": {
-          "input_tokens": 168488,
+          "input_tokens": 169320,
           "cached_input_tokens": 0,
-          "output_tokens": 477300,
-          "reasoning_tokens": 474755,
-          "total_tokens": 645788
+          "output_tokens": 556170,
+          "reasoning_tokens": 555562,
+          "total_tokens": 725490
         },
         "missing_counts": {
           "input_tokens": 0,
@@ -9597,15 +9597,15 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 4.911111111111111,
-          "official_mean_score": 4.911111111111111,
+          "provisional_mean_score": 10.352410683315991,
+          "official_mean_score": 10.352410683315991,
           "token_usage": {
             "totals": {
-              "input_tokens": 28082,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 48161,
-              "reasoning_tokens": 47845,
-              "total_tokens": 76243
+              "output_tokens": 112454,
+              "reasoning_tokens": 112356,
+              "total_tokens": 140674
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9625,15 +9625,15 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 5.1518258846816565,
-          "official_mean_score": 5.1518258846816565,
+          "provisional_mean_score": 15.799391891221802,
+          "official_mean_score": 15.799391891221802,
           "token_usage": {
             "totals": {
-              "input_tokens": 28080,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 3674,
-              "reasoning_tokens": 3554,
-              "total_tokens": 31754
+              "output_tokens": 178417,
+              "reasoning_tokens": 178259,
+              "total_tokens": 206637
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9653,15 +9653,15 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 9.03540780014939,
-          "official_mean_score": 9.03540780014939,
+          "provisional_mean_score": 12.500363636363636,
+          "official_mean_score": 12.500363636363636,
           "token_usage": {
             "totals": {
-              "input_tokens": 28080,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 6297,
-              "reasoning_tokens": 6136,
-              "total_tokens": 34377
+              "output_tokens": 117045,
+              "reasoning_tokens": 116901,
+              "total_tokens": 145265
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9681,15 +9681,15 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 0.0,
-          "official_mean_score": 0.0,
+          "provisional_mean_score": 42.53333333333333,
+          "official_mean_score": 42.53333333333333,
           "token_usage": {
             "totals": {
-              "input_tokens": 28080,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 76485,
-              "reasoning_tokens": 75833,
-              "total_tokens": 104565
+              "output_tokens": 28159,
+              "reasoning_tokens": 28117,
+              "total_tokens": 56379
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9709,15 +9709,15 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 5.0,
-          "official_mean_score": 5.0,
+          "provisional_mean_score": 45.422222222222224,
+          "official_mean_score": 45.422222222222224,
           "token_usage": {
             "totals": {
-              "input_tokens": 28080,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 189491,
-              "reasoning_tokens": 188926,
-              "total_tokens": 217571
+              "output_tokens": 26841,
+              "reasoning_tokens": 26778,
+              "total_tokens": 55061
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -9737,15 +9737,222 @@
           "processing_rate": 1.0,
           "api_success_rate": 1.0,
           "coverage": 1.0,
-          "provisional_mean_score": 2.7,
-          "official_mean_score": 2.7,
+          "provisional_mean_score": 25.099207653883305,
+          "official_mean_score": 25.099207653883305,
           "token_usage": {
             "totals": {
-              "input_tokens": 28086,
+              "input_tokens": 28220,
               "cached_input_tokens": 0,
-              "output_tokens": 153192,
-              "reasoning_tokens": 152461,
-              "total_tokens": 181278
+              "output_tokens": 93254,
+              "reasoning_tokens": 93151,
+              "total_tokens": 121474
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "MiniMax M4 (medium)",
+      "provider": "openai_chat",
+      "model_id": "minimax/minimax-m4",
+      "reasoning_label": "thinking",
+      "pricing": {
+        "input_per_million": 0.8,
+        "output_per_million": 3.1,
+        "cached_input_per_million": 0.05
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 30,
+      "api_failure_count": 0,
+      "graded_count": 30,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 44.02437444961917,
+      "official_mean_score": 44.02437444961917,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 169200,
+          "cached_input_tokens": 0,
+          "output_tokens": 2065957,
+          "reasoning_tokens": 2065461,
+          "total_tokens": 2235157
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 30,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 10.395296604571277,
+          "official_mean_score": 10.395296604571277,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 614404,
+              "reasoning_tokens": 614308,
+              "total_tokens": 642604
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 13.067683845152255,
+          "official_mean_score": 13.067683845152255,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 519243,
+              "reasoning_tokens": 519145,
+              "total_tokens": 547443
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 11.46548483697287,
+          "official_mean_score": 11.46548483697287,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 583916,
+              "reasoning_tokens": 583796,
+              "total_tokens": 612116
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 27207,
+              "reasoning_tokens": 27173,
+              "total_tokens": 55407
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 93.33333333333333,
+          "official_mean_score": 93.33333333333333,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 59036,
+              "reasoning_tokens": 58984,
+              "total_tokens": 87236
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 35.88444807768529,
+          "official_mean_score": 35.88444807768529,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 28200,
+              "cached_input_tokens": 0,
+              "output_tokens": 262151,
+              "reasoning_tokens": 262055,
+              "total_tokens": 290351
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -10574,6 +10781,213 @@
               "output_tokens": 100953,
               "reasoning_tokens": 100846,
               "total_tokens": 114863
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Qwen4 35B A3B (high)",
+      "provider": "openai_chat",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "reasoning_label": "effort-high",
+      "pricing": {
+        "input_per_million": 0.06,
+        "output_per_million": 0.36,
+        "cached_input_per_million": null
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 30,
+      "api_failure_count": 0,
+      "graded_count": 30,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 33.02207175737783,
+      "official_mean_score": 33.02207175737783,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 131730,
+          "cached_input_tokens": 0,
+          "output_tokens": 177837,
+          "reasoning_tokens": 177359,
+          "total_tokens": 309567
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 30,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 7.2592592592592595,
+          "official_mean_score": 7.2592592592592595,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 23602,
+              "reasoning_tokens": 23522,
+              "total_tokens": 45557
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 6.779706236323531,
+          "official_mean_score": 6.779706236323531,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 25484,
+              "reasoning_tokens": 25381,
+              "total_tokens": 47439
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 7.508111346273637,
+          "official_mean_score": 7.508111346273637,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 21153,
+              "reasoning_tokens": 21034,
+              "total_tokens": 43108
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 26403,
+              "reasoning_tokens": 26358,
+              "total_tokens": 48358
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 62.08086785009861,
+          "official_mean_score": 62.08086785009861,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 43526,
+              "reasoning_tokens": 43469,
+              "total_tokens": 65481
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 14.504485852311939,
+          "official_mean_score": 14.504485852311939,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 21955,
+              "cached_input_tokens": 0,
+              "output_tokens": 37669,
+              "reasoning_tokens": 37595,
+              "total_tokens": 59624
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -36249,7 +36663,7 @@
       "grading": null
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -36262,17 +36676,25 @@
         "width": 6,
         "height": 6
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S R L L R S L R R L R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 6056,
+        "reasoning_tokens": 6043,
+        "total_tokens": 7450
       },
-      "score": null,
-      "grading": null
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 12,
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
     },
     {
       "status": "api_failure",
@@ -36439,7 +36861,7 @@
       }
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -36452,20 +36874,28 @@
         "width": 12,
         "height": 12
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S L R L S L R S R L R S R L R L R L R S S R L S R L R L L R S",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 24582,
+        "reasoning_tokens": 24550,
+        "total_tokens": 25976
       },
-      "score": null,
-      "grading": null
+      "score": 87.09677419354838,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 27,
+        "actual_action_count": 31,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8709677419354839
+      }
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -36478,17 +36908,25 @@
         "width": 12,
         "height": 12
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S S R R L L R R L L L R S R R L R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 14527,
+        "reasoning_tokens": 14508,
+        "total_tokens": 15921
       },
-      "score": null,
-      "grading": null
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
     },
     {
       "status": "success",
@@ -36645,7 +37083,7 @@
       "grading": null
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -36658,17 +37096,25 @@
         "width": 15,
         "height": 15
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S L R R L S L R S R L L S S R R L R R L L L R",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 19497,
+        "reasoning_tokens": 19473,
+        "total_tokens": 20891
       },
-      "score": null,
-      "grading": null
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 23,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
     },
     {
       "status": "api_failure",
@@ -36723,7 +37169,7 @@
       "grading": null
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -36736,17 +37182,25 @@
         "width": 18,
         "height": 18
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S L R L R R L L R S R S L S L S R L L R R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 22198,
+        "reasoning_tokens": 22175,
+        "total_tokens": 23592
       },
-      "score": null,
-      "grading": null
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 22,
+        "actual_action_count": 22,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
     },
     {
       "status": "api_failure",
@@ -48076,9 +48530,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48086,23 +48540,23 @@
         "width": 4,
         "height": 4
       },
-      "output": "Looking at the maze image, I need to trace a path from the top entrance (blue arrow) to the right exit (red arrow).\n\nTracing the route:\n- Start above the maze, facing down\n- Enter the maze going down (S)\n- Navigate down through the left corridor\n- Turn right at the junction to head toward the exit corridor\n- Continue down toward the exit\n- Turn right at the final corner to exit\n\nS R S R S",
-      "format_valid": false,
+      "output": "S L R L S S",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 2621,
-        "reasoning_tokens": 2525,
-        "total_tokens": 8237
+        "output_tokens": 6488,
+        "reasoning_tokens": 6482,
+        "total_tokens": 12128
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 6,
-        "actual_action_count": 0,
-        "remaining_action_count": 6,
-        "completion_ratio": 0.0,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48110,9 +48564,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48120,23 +48574,23 @@
         "width": 4,
         "height": 4
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (entering from the left) to the red arrow (exiting from the bottom).\n\nFollowing the corridors:\n- Enter from the left going right\n- Turn down at the junction\n- Continue down through the passage\n- Turn left to navigate the middle section\n- Continue to reach the exit point\n- Exit downward\n\nS R S L S S",
-      "format_valid": false,
+      "output": "S R L R R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 2806,
-        "reasoning_tokens": 2717,
-        "total_tokens": 8422
+        "output_tokens": 3190,
+        "reasoning_tokens": 3184,
+        "total_tokens": 8830
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 6,
-        "actual_action_count": 0,
-        "remaining_action_count": 6,
-        "completion_ratio": 0.0,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48144,9 +48598,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48154,23 +48608,23 @@
         "width": 4,
         "height": 4
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (top entry) to the red arrow (bottom exit).\n\nLet me analyze the structure:\n- The entrance is at the top (left-center area)\n- There are two U-shaped alcoves in the upper-middle area\n- A partial wall exists in the lower portion\n- The exit is at the bottom (slightly right of center)\n\nTracing the path:\n1. Enter from the top going down (S) - travel through the left alcove corridor\n2. At the bottom of the alcove, turn left to exit through the right side opening (L)\n3. Continue right through the central corridor\n4. Turn right to head down toward the exit (R)\n5. Exit through the bottom opening (S)\n\nS L R S",
-      "format_valid": false,
+      "output": "S R L L S R",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 50745,
-        "reasoning_tokens": 50577,
-        "total_tokens": 56361
+        "output_tokens": 6304,
+        "reasoning_tokens": 6298,
+        "total_tokens": 11944
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 6,
-        "actual_action_count": 0,
-        "remaining_action_count": 6,
-        "completion_ratio": 0.0,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48178,9 +48632,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48188,23 +48642,23 @@
         "width": 4,
         "height": 4
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow on the right to the red arrow on the left.\n\n**Path analysis:**\n- Blue arrow enters from the right side, lower-middle area, facing west\n- Red arrow exits from the left side, upper-middle area, facing west\n- The path needs to go up (north) and left (west) to reach the destination\n\n**Tracing the path:**\n1. **S** - Enter the maze from the right, facing west\n2. Travel west through the corridor (automatic)\n3. **R** - At the corner, turn right to face north\n4. Travel north through the corridor (automatic)\n5. **L** - At the corner, turn left to face west\n6. Travel west through the corridor toward the exit (automatic)\n7. **S** - Exit through the left wall where the red arrow is\n\nS R L S",
-      "format_valid": false,
+      "output": "S R L R L S L R",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 11689,
-        "reasoning_tokens": 11496,
-        "total_tokens": 17305
+        "output_tokens": 4545,
+        "reasoning_tokens": 4537,
+        "total_tokens": 10185
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 8,
-        "actual_action_count": 0,
-        "remaining_action_count": 8,
-        "completion_ratio": 0.0,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48212,9 +48666,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48222,23 +48676,23 @@
         "width": 4,
         "height": 4
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (bottom-left entrance) to the red arrow (bottom-right exit).\n\nTracing through the maze:\n- Enter at the blue arrow gap going up\n- Continue up through the corridor\n- Turn right at the corner where the wall blocks forward movement\n- Continue right along the upper corridor\n- Turn right to head down\n- Continue down through the corridor\n- Final movement to exit at the red arrow\n\nS S R S R S S",
-      "format_valid": false,
+      "output": "S S R L R R R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 8624,
-        "reasoning_tokens": 8518,
-        "total_tokens": 14240
+        "output_tokens": 6680,
+        "reasoning_tokens": 6672,
+        "total_tokens": 12320
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 8,
-        "actual_action_count": 0,
-        "remaining_action_count": 8,
-        "completion_ratio": 0.0,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48246,9 +48700,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48256,23 +48710,23 @@
         "width": 6,
         "height": 6
       },
-      "output": "Looking at the maze image, I need to trace a path from the blue arrow (top entry) to the red arrow (right exit).\n\nTracing through the maze:\n- Enter from top going down (S)\n- Reach first junction, turn left to go east (L)\n- Continue east along the upper corridor (S)\n- Turn right to head south (R)\n- Continue south through the middle wall gap and through the lower section (S)\n- At the exit cell, turn left to face east and exit (L)\n\nS L S R S L",
-      "format_valid": false,
+      "output": "S S R L L R L S S R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 58504,
-        "reasoning_tokens": 58390,
-        "total_tokens": 64120
+        "output_tokens": 14710,
+        "reasoning_tokens": 14699,
+        "total_tokens": 20350
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 11,
-        "actual_action_count": 0,
-        "remaining_action_count": 11,
-        "completion_ratio": 0.0,
+        "actual_action_count": 11,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48280,9 +48734,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48290,23 +48744,23 @@
         "width": 6,
         "height": 6
       },
-      "output": "S R S L S L S",
+      "output": "S R L R L L S S",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 817,
-        "reasoning_tokens": 807,
-        "total_tokens": 6433
+        "output_tokens": 5970,
+        "reasoning_tokens": 5962,
+        "total_tokens": 11610
       },
-      "score": 25.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
-        "death": true,
+        "success": true,
+        "death": false,
         "optimal_action_count": 8,
-        "actual_action_count": 2,
-        "remaining_action_count": 6,
-        "completion_ratio": 0.25,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48314,9 +48768,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48324,23 +48778,23 @@
         "width": 6,
         "height": 6
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (bottom-left entrance) to the red arrow (right exit).\n\n**Tracing the path:**\n\n1. **S** - Enter the maze through the left wall gap (blue arrow), facing east\n2. **L** - Turn left (north) at the corner since the wall at x=380 blocks east\n3. **R** - Travel north along col 0 until above the bottom pocket wall, then turn east\n4. **R** - Travel east until hitting the vertical wall at x=620, then turn south\n5. **L** - Travel south past the bottom of wall at x=620, then turn east\n6. **L** - Travel east to the outer right wall, then turn north\n7. **R** - Travel north to the exit gap level, then turn east to exit\n\nS L R R L L R",
-      "format_valid": false,
+      "output": "S L R S S L R R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 60544,
-        "reasoning_tokens": 60351,
-        "total_tokens": 66160
+        "output_tokens": 12254,
+        "reasoning_tokens": 12245,
+        "total_tokens": 17894
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 9,
-        "actual_action_count": 0,
-        "remaining_action_count": 9,
-        "completion_ratio": 0.0,
+        "actual_action_count": 9,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48348,9 +48802,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48358,23 +48812,23 @@
         "width": 6,
         "height": 6
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (right side, upper area) to the red arrow (left side, upper area).\n\nTracing the path:\n- The blue arrow enters from the right going west\n- I can go up (north) into the upper row\n- Then traverse west through the upper row\n- And exit left (west) at the red arrow\n\nPath:\n- S: Enter the maze going west\n- R: Turn right (now facing north) at the first decision point\n- S: Continue straight (go north to row 0)\n- L: Turn left (now facing west)\n- S: Continue straight (go west to exit)\n\nS R S L S",
-      "format_valid": false,
+      "output": "S R L L R S L R R L R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 59599,
-        "reasoning_tokens": 59448,
-        "total_tokens": 65215
+        "output_tokens": 14412,
+        "reasoning_tokens": 14400,
+        "total_tokens": 20052
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 12,
-        "actual_action_count": 0,
-        "remaining_action_count": 12,
-        "completion_ratio": 0.0,
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48382,9 +48836,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48392,33 +48846,33 @@
         "width": 6,
         "height": 6
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (entering going up) to the red arrow (exiting going down).\n\nTracing from the blue entry:\n- Enter going up (north)\n- Continue up the corridor until reaching the upper right area blocked by walls\n- Turn left (west)\n- Continue west through the middle corridor\n- Turn left (south)\n- Continue south to exit at the red arrow\n\nS L S L S",
-      "format_valid": false,
+      "output": "S S R L S L L R L L R S",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 10027,
-        "reasoning_tokens": 9930,
-        "total_tokens": 15643
+        "output_tokens": 11690,
+        "reasoning_tokens": 11678,
+        "total_tokens": 17330
       },
-      "score": 0.0,
+      "score": 66.66666666666666,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 8,
-        "actual_action_count": 0,
-        "remaining_action_count": 8,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.6666666666666666
       }
     },
     {
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48426,33 +48880,33 @@
         "width": 9,
         "height": 9
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (top, entering downward) to the red arrow (bottom-left, exiting leftward).\n\nTracing the path through the maze corridors, navigating through junctions and turns:\n\nS R S L S R S L S L S L",
-      "format_valid": false,
+      "output": "S L R S S S S R S R L S S S R S S L L S R L L R R L R",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5618,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 3677,
-        "reasoning_tokens": 3614,
-        "total_tokens": 9295
+        "output_tokens": 34857,
+        "reasoning_tokens": 34830,
+        "total_tokens": 40497
       },
-      "score": 0.0,
+      "score": 32.81807372175981,
       "grading": {
         "success": false,
-        "death": false,
+        "death": true,
         "optimal_action_count": 23,
-        "actual_action_count": 0,
-        "remaining_action_count": 23,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
+        "actual_action_count": 12,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.41379310344827586,
+        "efficiency_ratio": 0.7931034482758621
       }
     },
     {
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48460,23 +48914,23 @@
         "width": 9,
         "height": 9
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (entering from the right at the bottom-right area) to the red arrow (exiting from the bottom, slightly left of center).\n\n**Tracing the path:**\n\n1. Starting outside the maze on the right side, facing left (W direction).\n2. **S**: Enter the maze and traverse the horizontal corridor going left. The corridor extends straight from the entry point to the corner.\n3. At the corner, the corridor turns downward.\n4. **L**: Turn left (from W, left = S/down) at this corner.\n5. **S**: Traverse the vertical corridor going down until reaching the exit cell.\n6. **S**: Exit the maze at the red arrow (continuing S direction).\n\nThe path is a simple L-shape: go left, turn down, go down, exit.\n\nS L S S",
-      "format_valid": false,
+      "output": "S R L R R L S S L S L L R L R R L L R S",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5618,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 43144,
-        "reasoning_tokens": 42957,
-        "total_tokens": 48762
+        "output_tokens": 37161,
+        "reasoning_tokens": 37141,
+        "total_tokens": 42801
       },
-      "score": 0.0,
+      "score": 100.0,
       "grading": {
-        "success": false,
+        "success": true,
         "death": false,
         "optimal_action_count": 20,
-        "actual_action_count": 0,
-        "remaining_action_count": 20,
-        "completion_ratio": 0.0,
+        "actual_action_count": 20,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -48484,9 +48938,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48494,33 +48948,33 @@
         "width": 9,
         "height": 9
       },
-      "output": "Looking at this maze, I need to trace the path from the top entrance (right side) to the bottom exit (middle).\n\nStarting at the blue arrow, entering south into the maze:\n\n1. **S** - Enter south through col 10, row 1\n2. **R** - Hit horizontal wall blocking south at bottom of row 1, turn right (west)\n3. **L** - Travel west until hitting vertical wall in row 1, turn left (south)\n4. **S** - Continue south through column\n5. **R** - At junction, turn right (west)\n6. **L** - Turn left (south)\n7. **S** - Continue south\n8. **R** - Turn right (west)\n9. **L** - Turn left (south) toward exit\n10. **S** - Exit south through bottom\n\n**S R L S R L S R L S**",
-      "format_valid": false,
+      "output": "S L S R S S S S S S R S S S L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 27895,
-        "reasoning_tokens": 27699,
-        "total_tokens": 33511
+        "output_tokens": 63904,
+        "reasoning_tokens": 63889,
+        "total_tokens": 69544
       },
-      "score": 0.0,
+      "score": 10.9375,
       "grading": {
         "success": false,
-        "death": false,
+        "death": true,
         "optimal_action_count": 14,
-        "actual_action_count": 0,
+        "actual_action_count": 2,
         "remaining_action_count": 14,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
+        "completion_ratio": 0.125,
+        "efficiency_ratio": 0.875
       }
     },
     {
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48528,116 +48982,14 @@
         "width": 9,
         "height": 9
       },
-      "output": "S L S R S L S R S",
+      "output": "S S L S S R S L R S R L R L R L L R R L",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 2314,
-        "reasoning_tokens": 2302,
-        "total_tokens": 7930
-      },
-      "score": 13.5,
-      "grading": {
-        "success": false,
-        "death": true,
-        "optimal_action_count": 18,
-        "actual_action_count": 3,
-        "remaining_action_count": 17,
-        "completion_ratio": 0.15,
-        "efficiency_ratio": 0.9
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_09x09_same_05",
-        "width": 9,
-        "height": 9
-      },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (right side, lower position) to the red arrow (right side, upper position).\n\n**Tracing the path:**\n\nStarting at the blue arrow (entering the bottom-right sub-maze going west):\n1. **S** - Enter the maze from the blue arrow, heading west\n2. **R** - Turn right (north) at the first wall at x≈1100\n3. **S** - Continue north\n4. **L** - Turn left (west) at the horizontal wall at y≈850\n5. **S** - Continue west\n6. **R** - Turn right (north) at the vertical wall at x≈900\n7. **S** - Continue north, exit bottom-right sub-maze through top boundary into top-right sub-maze\n8. **R** - Turn right (east) at the horizontal wall at y≈380\n9. **S** - Continue east to the red arrow exit\n\n**Verifying turn directions:**\n- Facing west → R turns north ✓\n- Facing north → L turns west ✓\n- Facing west → R turns north ✓\n- Facing north → R turns east ✓\n- Final direction east matches red arrow ✓\n\nS R S L S R S R S",
-      "format_valid": false,
-      "token_usage": {
-        "input_tokens": 5618,
-        "cached_input_tokens": null,
-        "output_tokens": 76162,
-        "reasoning_tokens": 75889,
-        "total_tokens": 81780
-      },
-      "score": 0.0,
-      "grading": {
-        "success": false,
-        "death": false,
-        "optimal_action_count": 15,
-        "actual_action_count": 0,
-        "remaining_action_count": 15,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_12x12_adjacent_01",
-        "width": 12,
-        "height": 12
-      },
-      "output": "Looking at the maze, I need to trace a path from the blue arrow (right side, middle) to the red arrow (top, center).\n\nStarting at the blue arrow, I'll enter going left (west), then navigate through the corridors, going generally up and toward the left to reach the top exit.\n\nTracing the path:\n- S: Enter going left into the maze\n- R: Turn up (go up the right corridor)\n- S: Continue up\n- L: Turn left (go west through top corridor)\n- S: Continue west\n- L: Turn down (must follow corridor)\n- S: Continue down\n- R: Turn left (head west)\n- S: Continue west then turn to face exit\n- R: Turn up to face exit\n- S: Move up to exit\n\nS R S L S L S R S R S",
-      "format_valid": false,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 8865,
-        "reasoning_tokens": 8686,
-        "total_tokens": 14481
-      },
-      "score": 0.0,
-      "grading": {
-        "success": false,
-        "death": false,
-        "optimal_action_count": 27,
-        "actual_action_count": 0,
-        "remaining_action_count": 27,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_12x12_adjacent_02",
-        "width": 12,
-        "height": 12
-      },
-      "output": "S L S R L S R L S L S",
-      "format_valid": true,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 4244,
-        "reasoning_tokens": 4230,
-        "total_tokens": 9860
+        "output_tokens": 60301,
+        "reasoning_tokens": 60281,
+        "total_tokens": 65941
       },
       "score": 9.0,
       "grading": {
@@ -48654,9 +49006,111 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R S R L L R R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 65928,
+        "reasoning_tokens": 65914,
+        "total_tokens": 71568
+      },
+      "score": 26.666666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 15,
+        "actual_action_count": 4,
+        "remaining_action_count": 11,
+        "completion_ratio": 0.26666666666666666,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L S R S R S R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 107108,
+        "reasoning_tokens": 107095,
+        "total_tokens": 112748
+      },
+      "score": 6.420927467300832,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 27,
+        "actual_action_count": 2,
+        "remaining_action_count": 27,
+        "completion_ratio": 0.06896551724137931,
+        "efficiency_ratio": 0.9310344827586207
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S R R L S S L L R S R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 49881,
+        "reasoning_tokens": 49865,
+        "total_tokens": 55521
+      },
+      "score": 27.77777777777778,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 5,
+        "remaining_action_count": 13,
+        "completion_ratio": 0.2777777777777778,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48664,14 +49118,48 @@
         "width": 12,
         "height": 12
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow at the bottom right to the red arrow at the top right.\n\nThe blue arrow points up, entering the maze at the bottom right (around column 10). Looking at the rightmost column, I can see it's a relatively clear vertical corridor going up to where the red arrow is.\n\nTracing the path: enter going up through the right column, then exit upward to the red arrow.\n\nS S",
+      "output": "S L S R S S S L S R L L R R L R R L R S S L S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 101909,
+        "reasoning_tokens": 101880,
+        "total_tokens": 107549
+      },
+      "score": 11.11111111111111,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 2,
+        "remaining_action_count": 16,
+        "completion_ratio": 0.1111111111111111,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "",
       "format_valid": false,
       "token_usage": {
-        "input_tokens": 5618,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 31961,
-        "reasoning_tokens": 31864,
-        "total_tokens": 37579
+        "output_tokens": 262000,
+        "reasoning_tokens": 262000,
+        "total_tokens": 267640
       },
       "score": 0.0,
       "grading": {
@@ -48688,43 +49176,9 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
+        "name": "MiniMax M4 (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_12x12_opposite_04",
-        "width": 12,
-        "height": 12
-      },
-      "output": "S S R S L S R S L S",
-      "format_valid": true,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 445,
-        "reasoning_tokens": 432,
-        "total_tokens": 6061
-      },
-      "score": 5.555555555555555,
-      "grading": {
-        "success": false,
-        "death": true,
-        "optimal_action_count": 18,
-        "actual_action_count": 1,
-        "remaining_action_count": 17,
-        "completion_ratio": 0.05555555555555555,
-        "efficiency_ratio": 1.0
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m4",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48732,23 +49186,363 @@
         "width": 12,
         "height": 12
       },
-      "output": "S S R S L S S L S R",
+      "output": "S S L S R R L R L R L L R S S S S S S S S S L L L R R L S S R L S L R R L S",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5640,
         "cached_input_tokens": null,
-        "output_tokens": 2646,
-        "reasoning_tokens": 2633,
-        "total_tokens": 8262
+        "output_tokens": 93506,
+        "reasoning_tokens": 93468,
+        "total_tokens": 99146
       },
-      "score": 10.0,
+      "score": 6.666666666666667,
       "grading": {
         "success": false,
         "death": true,
         "optimal_action_count": 30,
+        "actual_action_count": 2,
+        "remaining_action_count": 28,
+        "completion_ratio": 0.06666666666666667,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L L R L S R L S S R L R R L L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 128213,
+        "reasoning_tokens": 128192,
+        "total_tokens": 133853
+      },
+      "score": 10.344827586206897,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 29,
         "actual_action_count": 3,
+        "remaining_action_count": 26,
+        "completion_ratio": 0.10344827586206896,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S R S L S S R S S S S S S L R S L S S L R S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 126098,
+        "reasoning_tokens": 126071,
+        "total_tokens": 131738
+      },
+      "score": 29.166666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 24,
+        "actual_action_count": 7,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.2916666666666667,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R S S R L S R S L L S S R R L R R L L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 60428,
+        "reasoning_tokens": 60405,
+        "total_tokens": 66068
+      },
+      "score": 13.043478260869565,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 23,
+        "actual_action_count": 3,
+        "remaining_action_count": 20,
+        "completion_ratio": 0.13043478260869565,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R L R L R L L R R R L L L R R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 114519,
+        "reasoning_tokens": 114501,
+        "total_tokens": 120159
+      },
+      "score": 4.166666666666666,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 24,
+        "actual_action_count": 1,
+        "remaining_action_count": 23,
+        "completion_ratio": 0.041666666666666664,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R S S S L R R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 89985,
+        "reasoning_tokens": 89976,
+        "total_tokens": 95625
+      },
+      "score": 8.616780045351474,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 19,
+        "actual_action_count": 2,
+        "remaining_action_count": 19,
+        "completion_ratio": 0.09523809523809523,
+        "efficiency_ratio": 0.9047619047619048
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S S L R L R L R S S L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 147629,
+        "reasoning_tokens": 147615,
+        "total_tokens": 153269
+      },
+      "score": 9.090909090909092,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 22,
+        "actual_action_count": 2,
+        "remaining_action_count": 20,
+        "completion_ratio": 0.09090909090909091,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L S S S R S S L S S L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 37915,
+        "reasoning_tokens": 37898,
+        "total_tokens": 43555
+      },
+      "score": 4.761904761904762,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 1,
+        "remaining_action_count": 20,
+        "completion_ratio": 0.047619047619047616,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R L S S S R S S L L R R R L R L S R L R L S S S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 122675,
+        "reasoning_tokens": 122648,
+        "total_tokens": 128315
+      },
+      "score": 25.925925925925924,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 9,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.3333333333333333,
+        "efficiency_ratio": 0.7777777777777778
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S L R S L R L S R L R S S S R S L R S L S S S R S L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 125901,
+        "reasoning_tokens": 125871,
+        "total_tokens": 131541
+      },
+      "score": 10.405827263267428,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 25,
+        "actual_action_count": 4,
         "remaining_action_count": 27,
-        "completion_ratio": 0.1,
+        "completion_ratio": 0.12903225806451613,
+        "efficiency_ratio": 0.8064516129032258
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M4 (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m4",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R S L R L R L R L S S S R R L L S S L R L L R L R L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5640,
+        "cached_input_tokens": null,
+        "output_tokens": 149796,
+        "reasoning_tokens": 149764,
+        "total_tokens": 155436
+      },
+      "score": 7.142857142857142,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 28,
+        "actual_action_count": 2,
+        "remaining_action_count": 26,
+        "completion_ratio": 0.07142857142857142,
         "efficiency_ratio": 1.0
       }
     },
@@ -48758,32 +49552,32 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
-        "maze_id": "maze_15x15_adjacent_01",
-        "width": 15,
-        "height": 15
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
       },
-      "output": "S S R S L S L S L S S",
+      "output": "S R L R R",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 771,
-        "reasoning_tokens": 757,
-        "total_tokens": 6387
+        "output_tokens": 1881,
+        "reasoning_tokens": 1874,
+        "total_tokens": 7525
       },
-      "score": 6.035379812695108,
+      "score": 16.666666666666664,
       "grading": {
         "success": false,
         "death": true,
-        "optimal_action_count": 29,
-        "actual_action_count": 2,
-        "remaining_action_count": 29,
-        "completion_ratio": 0.06451612903225806,
-        "efficiency_ratio": 0.9354838709677419
+        "optimal_action_count": 6,
+        "actual_action_count": 1,
+        "remaining_action_count": 5,
+        "completion_ratio": 0.16666666666666666,
+        "efficiency_ratio": 1.0
       }
     },
     {
@@ -48792,32 +49586,32 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
-        "maze_id": "maze_15x15_adjacent_02",
-        "width": 15,
-        "height": 15
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
       },
-      "output": "S S R S L S R L S R",
+      "output": "S R L R R L",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 475,
-        "reasoning_tokens": 462,
-        "total_tokens": 6091
+        "output_tokens": 2197,
+        "reasoning_tokens": 2190,
+        "total_tokens": 7841
       },
-      "score": 7.100591715976332,
+      "score": 100.0,
       "grading": {
-        "success": false,
-        "death": true,
-        "optimal_action_count": 24,
-        "actual_action_count": 2,
-        "remaining_action_count": 24,
-        "completion_ratio": 0.07692307692307693,
-        "efficiency_ratio": 0.9230769230769231
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
       }
     },
     {
@@ -48826,22 +49620,294 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
-        "maze_id": "maze_15x15_opposite_03",
-        "width": 15,
-        "height": 15
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
       },
-      "output": "S R S L S R S L S R S L",
+      "output": "No valid command sequence exists.",
+      "format_valid": false,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 18936,
+        "reasoning_tokens": 18928,
+        "total_tokens": 24580
+      },
+      "score": 0.0,
+      "grading": {
+        "success": false,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 0,
+        "remaining_action_count": 6,
+        "completion_ratio": 0.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R L L R",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 635,
-        "reasoning_tokens": 620,
-        "total_tokens": 6251
+        "output_tokens": 2417,
+        "reasoning_tokens": 2408,
+        "total_tokens": 8061
+      },
+      "score": 48.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 8,
+        "actual_action_count": 6,
+        "remaining_action_count": 4,
+        "completion_ratio": 0.6,
+        "efficiency_ratio": 0.8
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S S R L R B R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 2728,
+        "reasoning_tokens": 2717,
+        "total_tokens": 8372
+      },
+      "score": 48.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 8,
+        "actual_action_count": 6,
+        "remaining_action_count": 4,
+        "completion_ratio": 0.6,
+        "efficiency_ratio": 0.8
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L R L S S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 8910,
+        "reasoning_tokens": 8896,
+        "total_tokens": 14554
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 11,
+        "actual_action_count": 11,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R L L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 3388,
+        "reasoning_tokens": 3377,
+        "total_tokens": 9032
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R R L S R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 5391,
+        "reasoning_tokens": 5378,
+        "total_tokens": 11035
+      },
+      "score": 11.11111111111111,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 9,
+        "actual_action_count": 1,
+        "remaining_action_count": 8,
+        "completion_ratio": 0.1111111111111111,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": "R L L S R R L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 3928,
+        "reasoning_tokens": 3914,
+        "total_tokens": 9572
+      },
+      "score": 0.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 12,
+        "actual_action_count": 0,
+        "remaining_action_count": 12,
+        "completion_ratio": 0.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L S L S L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 5224,
+        "reasoning_tokens": 5213,
+        "total_tokens": 10868
+      },
+      "score": 16.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 8,
+        "actual_action_count": 2,
+        "remaining_action_count": 8,
+        "completion_ratio": 0.2,
+        "efficiency_ratio": 0.8
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L L S R R L L R L S R R L L S R L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 13554,
+        "reasoning_tokens": 13528,
+        "total_tokens": 19198
       },
       "score": 7.36,
       "grading": {
@@ -48860,7 +49926,415 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R R L S L L S R L S L S L S R R R L R L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 9039,
+        "reasoning_tokens": 9011,
+        "total_tokens": 14683
+      },
+      "score": 34.02646502835539,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 20,
+        "actual_action_count": 9,
+        "remaining_action_count": 14,
+        "completion_ratio": 0.391304347826087,
+        "efficiency_ratio": 0.8695652173913043
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L R R L L R S R S S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 21013,
+        "reasoning_tokens": 20997,
+        "total_tokens": 26657
+      },
+      "score": 48.44290657439446,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 14,
+        "actual_action_count": 10,
+        "remaining_action_count": 7,
+        "completion_ratio": 0.5882352941176471,
+        "efficiency_ratio": 0.8235294117647058
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L R L R L S R R L R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 27538,
+        "reasoning_tokens": 27521,
+        "total_tokens": 33182
+      },
+      "score": 9.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 2,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.1,
+        "efficiency_ratio": 0.9
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L S L R R L L R R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 22110,
+        "reasoning_tokens": 22094,
+        "total_tokens": 27754
+      },
+      "score": 26.666666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 15,
+        "actual_action_count": 4,
+        "remaining_action_count": 11,
+        "completion_ratio": 0.26666666666666666,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S R R L L S S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 8737,
+        "reasoning_tokens": 8724,
+        "total_tokens": 14381
+      },
+      "score": 8.428720083246619,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 27,
+        "actual_action_count": 3,
+        "remaining_action_count": 28,
+        "completion_ratio": 0.0967741935483871,
+        "efficiency_ratio": 0.8709677419354839
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "No valid command sequence exists.",
+      "format_valid": false,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 20064,
+        "reasoning_tokens": 20056,
+        "total_tokens": 25708
+      },
+      "score": 0.0,
+      "grading": {
+        "success": false,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 0,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L S S R R L L R S S R L S R S S S R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 34601,
+        "reasoning_tokens": 34576,
+        "total_tokens": 40245
+      },
+      "score": 11.11111111111111,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 2,
+        "remaining_action_count": 16,
+        "completion_ratio": 0.1111111111111111,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L R S L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 32524,
+        "reasoning_tokens": 32513,
+        "total_tokens": 38168
+      },
+      "score": 5.555555555555555,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 1,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.05555555555555555,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S S S R R L L S R S S L L S R S L S L S S R R S L S L S L R R L R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 16528,
+        "reasoning_tokens": 16487,
+        "total_tokens": 22172
+      },
+      "score": 26.666666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 30,
+        "actual_action_count": 8,
+        "remaining_action_count": 22,
+        "completion_ratio": 0.26666666666666666,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S S R S L R S S S S S L S S R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 39485,
+        "reasoning_tokens": 39462,
+        "total_tokens": 45129
+      },
+      "score": 9.666666666666666,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 29,
+        "actual_action_count": 3,
+        "remaining_action_count": 27,
+        "completion_ratio": 0.1,
+        "efficiency_ratio": 0.9666666666666667
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R L S S R S R S L L S R R L L L R S L R S R S S L S S S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 38267,
+        "reasoning_tokens": 38228,
+        "total_tokens": 43911
+      },
+      "score": 10.650887573964498,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 24,
+        "actual_action_count": 3,
+        "remaining_action_count": 23,
+        "completion_ratio": 0.11538461538461539,
+        "efficiency_ratio": 0.9230769230769231
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R L S R S S L S S R R S L R L S S S R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 32982,
+        "reasoning_tokens": 32955,
+        "total_tokens": 38626
+      },
+      "score": 13.043478260869565,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 23,
+        "actual_action_count": 3,
+        "remaining_action_count": 20,
+        "completion_ratio": 0.13043478260869565,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48868,24 +50342,24 @@
         "width": 15,
         "height": 15
       },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (entering from upper-left) to the red arrow (exiting from lower-right).\n\nTracing through the corridors, navigating turns at junctions:\n\nS R S L S L R S R S L S R S L S",
-      "format_valid": false,
+      "output": "S S R L R L R R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 1432,
-        "reasoning_tokens": 1370,
-        "total_tokens": 7048
+        "output_tokens": 38675,
+        "reasoning_tokens": 38626,
+        "total_tokens": 44319
       },
-      "score": 0.0,
+      "score": 28.40236686390533,
       "grading": {
         "success": false,
-        "death": false,
+        "death": true,
         "optimal_action_count": 24,
-        "actual_action_count": 0,
-        "remaining_action_count": 24,
-        "completion_ratio": 0.0,
-        "efficiency_ratio": 1.0
+        "actual_action_count": 8,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.3076923076923077,
+        "efficiency_ratio": 0.9230769230769231
       }
     },
     {
@@ -48894,7 +50368,7 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48902,24 +50376,24 @@
         "width": 15,
         "height": 15
       },
-      "output": "S S R S L S S L R S S R S",
+      "output": "S L R S R S S R S L R L S L R R R",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 361,
-        "reasoning_tokens": 345,
-        "total_tokens": 5977
+        "output_tokens": 29008,
+        "reasoning_tokens": 28988,
+        "total_tokens": 34652
       },
-      "score": 5.263157894736842,
+      "score": 17.233560090702948,
       "grading": {
         "success": false,
         "death": true,
         "optimal_action_count": 19,
-        "actual_action_count": 1,
-        "remaining_action_count": 18,
-        "completion_ratio": 0.05263157894736842,
-        "efficiency_ratio": 1.0
+        "actual_action_count": 4,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.19047619047619047,
+        "efficiency_ratio": 0.9047619047619048
       }
     },
     {
@@ -48928,7 +50402,7 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -48936,125 +50410,23 @@
         "width": 18,
         "height": 18
       },
-      "output": "S R S L S R S L S R S",
+      "output": "S S L R S R L L S R S S L R R R R R L",
       "format_valid": true,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 594,
-        "reasoning_tokens": 580,
-        "total_tokens": 6210
+        "output_tokens": 20362,
+        "reasoning_tokens": 20341,
+        "total_tokens": 26006
       },
-      "score": 7.6388888888888875,
+      "score": 18.181818181818183,
       "grading": {
         "success": false,
         "death": true,
         "optimal_action_count": 22,
-        "actual_action_count": 2,
-        "remaining_action_count": 22,
-        "completion_ratio": 0.08333333333333333,
-        "efficiency_ratio": 0.9166666666666666
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_18x18_adjacent_02",
-        "width": 18,
-        "height": 18
-      },
-      "output": "S R S L S R S L",
-      "format_valid": true,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 359,
-        "reasoning_tokens": 348,
-        "total_tokens": 5975
-      },
-      "score": 13.111342351716962,
-      "grading": {
-        "success": false,
-        "death": true,
-        "optimal_action_count": 21,
-        "actual_action_count": 6,
-        "remaining_action_count": 25,
-        "completion_ratio": 0.1935483870967742,
-        "efficiency_ratio": 0.6774193548387096
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_18x18_opposite_03",
-        "width": 18,
-        "height": 18
-      },
-      "output": "S L S R L S R L S R S",
-      "format_valid": true,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 1148,
-        "reasoning_tokens": 1134,
-        "total_tokens": 6764
-      },
-      "score": 17.28395061728395,
-      "grading": {
-        "success": false,
-        "death": true,
-        "optimal_action_count": 21,
-        "actual_action_count": 6,
-        "remaining_action_count": 21,
-        "completion_ratio": 0.2222222222222222,
-        "efficiency_ratio": 0.7777777777777778
-      }
-    },
-    {
-      "status": "success",
-      "scoring_version": 4,
-      "model": {
-        "name": "MiniMax M3.1 Flash (medium)",
-        "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
-        "reasoning_label": "thinking"
-      },
-      "maze": {
-        "maze_id": "maze_18x18_opposite_04",
-        "width": 18,
-        "height": 18
-      },
-      "output": "Looking at this maze, I need to trace a path from the blue arrow (top entrance) to the red arrow (bottom exit).\n\nLet me analyze the structure carefully:\n- Blue arrow enters at the top, pointing down (into the maze)\n- Red arrow exits at the bottom-left area\n- I need to navigate through junctions, turning at each one\n\nTracing through the corridors from the top entrance downward, making turns at each decision point:\n\nS S L S R S L S R S S L R S",
-      "format_valid": false,
-      "token_usage": {
-        "input_tokens": 5616,
-        "cached_input_tokens": null,
-        "output_tokens": 1280,
-        "reasoning_tokens": 1174,
-        "total_tokens": 6896
-      },
-      "score": 0.0,
-      "grading": {
-        "success": false,
-        "death": false,
-        "optimal_action_count": 25,
-        "actual_action_count": 0,
-        "remaining_action_count": 25,
-        "completion_ratio": 0.0,
+        "actual_action_count": 4,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.18181818181818182,
         "efficiency_ratio": 1.0
       }
     },
@@ -49064,7 +50436,109 @@
       "model": {
         "name": "MiniMax M3.1 Flash (medium)",
         "provider": "openai_chat",
-        "model_id": "minimax/minimax-m3",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S L L R S R R L L S S S L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 24059,
+        "reasoning_tokens": 24040,
+        "total_tokens": 29703
+      },
+      "score": 30.24,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 9,
+        "remaining_action_count": 16,
+        "completion_ratio": 0.36,
+        "efficiency_ratio": 0.84
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R S R S R S S L L R S L S R S S S L R R L S R R L S S R R L S R R L S R L R S R R L S S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 28324,
+        "reasoning_tokens": 28277,
+        "total_tokens": 33968
+      },
+      "score": 10.08,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 3,
+        "remaining_action_count": 22,
+        "completion_ratio": 0.12,
+        "efficiency_ratio": 0.84
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "reasoning_label": "thinking"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R S L L R L S R L R L S R L S R L S R L S R L S R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5644,
+        "cached_input_tokens": null,
+        "output_tokens": 27808,
+        "reasoning_tokens": 27774,
+        "total_tokens": 33452
+      },
+      "score": 4.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 25,
+        "actual_action_count": 1,
+        "remaining_action_count": 24,
+        "completion_ratio": 0.04,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "MiniMax M3.1 Flash (medium)",
+        "provider": "openai_chat",
+        "model_id": "minimax/minimax-m3.1-flash",
         "reasoning_label": "thinking"
       },
       "maze": {
@@ -49072,23 +50546,23 @@
         "width": 18,
         "height": 18
       },
-      "output": "S R S L S R S S L S S R S",
-      "format_valid": true,
+      "output": "No valid command sequence exists; the starting point is enclosed by walls and cannot reach the destination.",
+      "format_valid": false,
       "token_usage": {
-        "input_tokens": 5616,
+        "input_tokens": 5644,
         "cached_input_tokens": null,
-        "output_tokens": 2916,
-        "reasoning_tokens": 2900,
-        "total_tokens": 8532
+        "output_tokens": 16492,
+        "reasoning_tokens": 16469,
+        "total_tokens": 22136
       },
-      "score": 7.142857142857142,
+      "score": 0.0,
       "grading": {
         "success": false,
-        "death": true,
+        "death": false,
         "optimal_action_count": 28,
-        "actual_action_count": 2,
-        "remaining_action_count": 26,
-        "completion_ratio": 0.07142857142857142,
+        "actual_action_count": 0,
+        "remaining_action_count": 28,
+        "completion_ratio": 0.0,
         "efficiency_ratio": 1.0
       }
     },
@@ -50109,6 +51583,1026 @@
         "actual_action_count": 2,
         "remaining_action_count": 26,
         "completion_ratio": 0.07142857142857142,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4584,
+        "reasoning_tokens": 4576,
+        "total_tokens": 8975
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4705,
+        "reasoning_tokens": 4697,
+        "total_tokens": 9096
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L L S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5492,
+        "reasoning_tokens": 5483,
+        "total_tokens": 9883
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 6383,
+        "reasoning_tokens": 6373,
+        "total_tokens": 10774
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S S R L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5239,
+        "reasoning_tokens": 5229,
+        "total_tokens": 9630
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 7866,
+        "reasoning_tokens": 7855,
+        "total_tokens": 12257
+      },
+      "score": 52.071005917159766,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 11,
+        "actual_action_count": 8,
+        "remaining_action_count": 5,
+        "completion_ratio": 0.6153846153846154,
+        "efficiency_ratio": 0.8461538461538461
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R L L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5863,
+        "reasoning_tokens": 5853,
+        "total_tokens": 10254
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S L R L R R L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 10184,
+        "reasoning_tokens": 10172,
+        "total_tokens": 14575
+      },
+      "score": 33.33333333333333,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 9,
+        "actual_action_count": 3,
+        "remaining_action_count": 6,
+        "completion_ratio": 0.3333333333333333,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R R S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 10784,
+        "reasoning_tokens": 10770,
+        "total_tokens": 15175
+      },
+      "score": 25.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 12,
+        "actual_action_count": 3,
+        "remaining_action_count": 9,
+        "completion_ratio": 0.25,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 8829,
+        "reasoning_tokens": 8819,
+        "total_tokens": 13220
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L S L S S L L S L S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 6334,
+        "reasoning_tokens": 6318,
+        "total_tokens": 10725
+      },
+      "score": 4.3478260869565215,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 23,
+        "actual_action_count": 1,
+        "remaining_action_count": 22,
+        "completion_ratio": 0.043478260869565216,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S R S L S L S L S R S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 8204,
+        "reasoning_tokens": 8188,
+        "total_tokens": 12595
+      },
+      "score": 5.0,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 20,
+        "actual_action_count": 1,
+        "remaining_action_count": 19,
+        "completion_ratio": 0.05,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S S S L S L S L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 9373,
+        "reasoning_tokens": 9360,
+        "total_tokens": 13764
+      },
+      "score": 14.285714285714285,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 14,
+        "actual_action_count": 2,
+        "remaining_action_count": 12,
+        "completion_ratio": 0.14285714285714285,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L R L L R L S L L L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4366,
+        "reasoning_tokens": 4353,
+        "total_tokens": 8757
+      },
+      "score": 22.22222222222222,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 4,
+        "remaining_action_count": 14,
+        "completion_ratio": 0.2222222222222222,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L S L S R S R S L S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 9392,
+        "reasoning_tokens": 9376,
+        "total_tokens": 13783
+      },
+      "score": 26.666666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 15,
+        "actual_action_count": 4,
+        "remaining_action_count": 11,
+        "completion_ratio": 0.26666666666666666,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L S L S R S L S L S R S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 3411,
+        "reasoning_tokens": 3394,
+        "total_tokens": 7802
+      },
+      "score": 7.4074074074074066,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 27,
+        "actual_action_count": 2,
+        "remaining_action_count": 25,
+        "completion_ratio": 0.07407407407407407,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S R S L L S R S L S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4286,
+        "reasoning_tokens": 4272,
+        "total_tokens": 8677
+      },
+      "score": 5.555555555555555,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 1,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.05555555555555555,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S S S S S S S S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 6169,
+        "reasoning_tokens": 6156,
+        "total_tokens": 10560
+      },
+      "score": 11.11111111111111,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 2,
+        "remaining_action_count": 16,
+        "completion_ratio": 0.1111111111111111,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L S L S L S R S R S L S L S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5565,
+        "reasoning_tokens": 5545,
+        "total_tokens": 9956
+      },
+      "score": 5.555555555555555,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 18,
+        "actual_action_count": 1,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.05555555555555555,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L L S S R R R R R R R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4171,
+        "reasoning_tokens": 4155,
+        "total_tokens": 8562
+      },
+      "score": 6.666666666666667,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 30,
+        "actual_action_count": 2,
+        "remaining_action_count": 28,
+        "completion_ratio": 0.06666666666666667,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S S S S S S L S S S S S S L S S S S S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5410,
+        "reasoning_tokens": 5385,
+        "total_tokens": 9801
+      },
+      "score": 9.666666666666666,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 29,
+        "actual_action_count": 3,
+        "remaining_action_count": 27,
+        "completion_ratio": 0.1,
+        "efficiency_ratio": 0.9666666666666667
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S S S S S R S R S S R S R S S R S R S S R S R R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5029,
+        "reasoning_tokens": 5002,
+        "total_tokens": 9420
+      },
+      "score": 7.100591715976332,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 24,
+        "actual_action_count": 2,
+        "remaining_action_count": 24,
+        "completion_ratio": 0.07692307692307693,
+        "efficiency_ratio": 0.9230769230769231
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S R S L S R S L S R S L S R S L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4340,
+        "reasoning_tokens": 4319,
+        "total_tokens": 8731
+      },
+      "score": 4.3478260869565215,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 23,
+        "actual_action_count": 1,
+        "remaining_action_count": 22,
+        "completion_ratio": 0.043478260869565216,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R R S L S R R S R S R R S L S R R S R R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4648,
+        "reasoning_tokens": 4625,
+        "total_tokens": 9039
+      },
+      "score": 4.166666666666666,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 24,
+        "actual_action_count": 1,
+        "remaining_action_count": 23,
+        "completion_ratio": 0.041666666666666664,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 6057,
+        "reasoning_tokens": 6050,
+        "total_tokens": 10448
+      },
+      "score": 8.616780045351474,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 19,
+        "actual_action_count": 2,
+        "remaining_action_count": 19,
+        "completion_ratio": 0.09523809523809523,
+        "efficiency_ratio": 0.9047619047619048
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R R R R R R R R R R R R S S S S S S S S S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4884,
+        "reasoning_tokens": 4858,
+        "total_tokens": 9275
+      },
+      "score": 9.090909090909092,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 22,
+        "actual_action_count": 2,
+        "remaining_action_count": 20,
+        "completion_ratio": 0.09090909090909091,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R R R R R R R S L R R S L L S R R S L S R S L S R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 5145,
+        "reasoning_tokens": 5116,
+        "total_tokens": 9536
+      },
+      "score": 7.9395085066162565,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 2,
+        "remaining_action_count": 21,
+        "completion_ratio": 0.08695652173913043,
+        "efficiency_ratio": 0.9130434782608695
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R S L S S R R L S S R R S L S S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 3562,
+        "reasoning_tokens": 3541,
+        "total_tokens": 7953
+      },
+      "score": 10.08,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 3,
+        "remaining_action_count": 22,
+        "completion_ratio": 0.12,
+        "efficiency_ratio": 0.84
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R S L S S R S L S S R S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 3293,
+        "reasoning_tokens": 3275,
+        "total_tokens": 7684
+      },
+      "score": 6.858710562414266,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 25,
+        "actual_action_count": 2,
+        "remaining_action_count": 25,
+        "completion_ratio": 0.07407407407407407,
+        "efficiency_ratio": 0.9259259259259259
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Qwen4 35B A3B (high)",
+        "provider": "openai_chat",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "reasoning_label": "effort-high"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R S R R S L S R R S R R S R S L R R S R R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 4391,
+        "cached_input_tokens": null,
+        "output_tokens": 4269,
+        "reasoning_tokens": 4244,
+        "total_tokens": 8660
+      },
+      "score": 3.571428571428571,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 28,
+        "actual_action_count": 1,
+        "remaining_action_count": 27,
+        "completion_ratio": 0.03571428571428571,
         "efficiency_ratio": 1.0
       }
     },
