@@ -2,8 +2,8 @@
   "schema_version": 2,
   "scoring_version": 4,
   "status": "completed",
-  "expected_result_count": 1590,
-  "processed_result_count": 1590,
+  "expected_result_count": 1620,
+  "processed_result_count": 1620,
   "models": [
     {
       "name": "Claude Fable 5 (medium)",
@@ -5595,6 +5595,213 @@
       }
     },
     {
+      "name": "GPT-6.3 Astra (medium)",
+      "provider": "openai_responses",
+      "model_id": "gpt-6.3-astra",
+      "reasoning_label": "effort-medium",
+      "pricing": {
+        "input_per_million": 8.0,
+        "output_per_million": 40.0,
+        "cached_input_per_million": null
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 30,
+      "api_failure_count": 0,
+      "graded_count": 30,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 89.14392640660566,
+      "official_mean_score": 89.14392640660566,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 155400,
+          "cached_input_tokens": 0,
+          "output_tokens": 15488,
+          "reasoning_tokens": 14721,
+          "total_tokens": 170888
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 30,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 84.79910714285714,
+          "official_mean_score": 84.79910714285714,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 3700,
+              "reasoning_tokens": 3542,
+              "total_tokens": 29600
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 80.33608086307723,
+          "official_mean_score": 80.33608086307723,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 5734,
+              "reasoning_tokens": 5558,
+              "total_tokens": 31634
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 74.91355561888477,
+          "official_mean_score": 74.91355561888477,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 3653,
+              "reasoning_tokens": 3489,
+              "total_tokens": 29553
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 316,
+              "reasoning_tokens": 252,
+              "total_tokens": 26216
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 605,
+              "reasoning_tokens": 527,
+              "total_tokens": 26505
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 94.81481481481481,
+          "official_mean_score": 94.81481481481481,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25900,
+              "cached_input_tokens": 0,
+              "output_tokens": 1480,
+              "reasoning_tokens": 1353,
+              "total_tokens": 27380
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
       "name": "Gemini 3.1 Flash-Lite (medium)",
       "provider": "google",
       "model_id": "gemini-3.1-flash-lite",
@@ -11002,6 +11209,1026 @@
     }
   ],
   "results": [
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 63,
+        "reasoning_tokens": 51,
+        "total_tokens": 5243
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 55,
+        "reasoning_tokens": 43,
+        "total_tokens": 5235
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 50,
+        "reasoning_tokens": 38,
+        "total_tokens": 5230
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 62,
+        "reasoning_tokens": 48,
+        "total_tokens": 5242
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S S R L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 86,
+        "reasoning_tokens": 72,
+        "total_tokens": 5266
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L R L S S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 112,
+        "reasoning_tokens": 95,
+        "total_tokens": 5292
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 11,
+        "actual_action_count": 11,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R L L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 78,
+        "reasoning_tokens": 64,
+        "total_tokens": 5258
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S L R S S L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 137,
+        "reasoning_tokens": 122,
+        "total_tokens": 5317
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 9,
+        "actual_action_count": 9,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S L R R L S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 163,
+        "reasoning_tokens": 145,
+        "total_tokens": 5343
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 12,
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 115,
+        "reasoning_tokens": 101,
+        "total_tokens": 5295
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L S R R L L R L S R R L L S R L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 348,
+        "reasoning_tokens": 319,
+        "total_tokens": 5528
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 23,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R R L S L S R L L L L R R L R R L L R S R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 474,
+        "reasoning_tokens": 441,
+        "total_tokens": 5654
+      },
+      "score": 74.07407407407408,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 20,
+        "actual_action_count": 27,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.7407407407407407
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L R R L S S S R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 190,
+        "reasoning_tokens": 170,
+        "total_tokens": 5370
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 14,
+        "actual_action_count": 14,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L R L R L R S R L R L R L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 226,
+        "reasoning_tokens": 202,
+        "total_tokens": 5406
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R L R R L L R R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 242,
+        "reasoning_tokens": 221,
+        "total_tokens": 5422
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 15,
+        "actual_action_count": 15,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L R L S L R S R L R S S S R L R L R R S L R L R L R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 1136,
+        "reasoning_tokens": 1099,
+        "total_tokens": 6316
+      },
+      "score": 63.28125,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 27,
+        "actual_action_count": 24,
+        "remaining_action_count": 8,
+        "completion_ratio": 0.75,
+        "efficiency_ratio": 0.84375
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S R R L L R R L L L R S R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 513,
+        "reasoning_tokens": 489,
+        "total_tokens": 5693
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L R S R L R L L R R L L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 611,
+        "reasoning_tokens": 587,
+        "total_tokens": 5791
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S R L L R L R R L L S S R S S L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 563,
+        "reasoning_tokens": 536,
+        "total_tokens": 5743
+      },
+      "score": 85.71428571428571,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8571428571428571
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S S S R R L S L R S L L R S S R L S L S S L S S R L R L L R R L L R R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 877,
+        "reasoning_tokens": 831,
+        "total_tokens": 6057
+      },
+      "score": 75.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 30,
+        "actual_action_count": 40,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.75
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R L R R L L R R L L S S S S R L R L S L R R S L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 794,
+        "reasoning_tokens": 759,
+        "total_tokens": 5974
+      },
+      "score": 82.75862068965517,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 29,
+        "actual_action_count": 24,
+        "remaining_action_count": 5,
+        "completion_ratio": 0.8275862068965517,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S R S S R S S L L S R R L L S S L R L R L R S S R L R R L R L S L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 1003,
+        "reasoning_tokens": 959,
+        "total_tokens": 6183
+      },
+      "score": 63.1578947368421,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 38,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.631578947368421
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S R L R L L R R L R R L S S L R R L S S L R S R L R L R S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 1440,
+        "reasoning_tokens": 1402,
+        "total_tokens": 6620
+      },
+      "score": 71.875,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 32,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.71875
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S R L R L R S R L L S S L R S R L S R S S S L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 1516,
+        "reasoning_tokens": 1483,
+        "total_tokens": 6696
+      },
+      "score": 88.88888888888889,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 27,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8888888888888888
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L S R L R S R S L S R L L R R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 981,
+        "reasoning_tokens": 955,
+        "total_tokens": 6161
+      },
+      "score": 95.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 19,
+        "actual_action_count": 20,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.95
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R L S S R R S L S R S L R S L R L L R L R L L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 662,
+        "reasoning_tokens": 626,
+        "total_tokens": 5842
+      },
+      "score": 73.33333333333333,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 22,
+        "actual_action_count": 30,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.7333333333333333
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S S S L R L S S S L S S R L R L L R R R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 646,
+        "reasoning_tokens": 616,
+        "total_tokens": 5826
+      },
+      "score": 21.694214876033058,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 21,
+        "actual_action_count": 5,
+        "remaining_action_count": 17,
+        "completion_ratio": 0.22727272727272727,
+        "efficiency_ratio": 0.9545454545454546
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R S S L R L R S S S L R S R S L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 587,
+        "reasoning_tokens": 560,
+        "total_tokens": 5767
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 21,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S S L R L R L R R L L R S S R L S R L R S R L L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 808,
+        "reasoning_tokens": 773,
+        "total_tokens": 5988
+      },
+      "score": 86.20689655172413,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 25,
+        "actual_action_count": 29,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8620689655172413
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "openai_responses",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_label": "effort-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R R L L R L R L R S R L S L R L S R L R R L R L R S L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5180,
+        "cached_input_tokens": null,
+        "output_tokens": 950,
+        "reasoning_tokens": 914,
+        "total_tokens": 6130
+      },
+      "score": 93.33333333333333,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 28,
+        "actual_action_count": 30,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9333333333333333
+      }
+    },
     {
       "status": "success",
       "scoring_version": 4,
