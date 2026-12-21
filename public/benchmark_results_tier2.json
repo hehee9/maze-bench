@@ -2,8 +2,8 @@
   "schema_version": 2,
   "scoring_version": 4,
   "status": "completed",
-  "expected_result_count": 360,
-  "processed_result_count": 360,
+  "expected_result_count": 400,
+  "processed_result_count": 400,
   "models": [
     {
       "name": "Claude Fable 5.1 (medium)",
@@ -459,6 +459,157 @@
       }
     },
     {
+      "name": "Claude Opus 5.6 (medium)",
+      "provider": "anthropic",
+      "model_id": "claude-opus-5-6",
+      "reasoning_label": "effort-medium_thinking-adaptive",
+      "pricing": {
+        "input_per_million": 4.0,
+        "output_per_million": 20.0,
+        "cached_input_per_million": null
+      },
+      "expected_count": 20,
+      "processed_count": 20,
+      "api_success_count": 20,
+      "api_failure_count": 0,
+      "graded_count": 20,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 94.68905159574734,
+      "official_mean_score": 94.68905159574734,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 102800,
+          "cached_input_tokens": 0,
+          "output_tokens": 111610,
+          "reasoning_tokens": 110155,
+          "total_tokens": 214410
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 20,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 98.84615384615384,
+          "official_mean_score": 98.84615384615384,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 16792,
+              "reasoning_tokens": 16529,
+              "total_tokens": 42492
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 95.4595131644312,
+          "official_mean_score": 95.4595131644312,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 23654,
+              "reasoning_tokens": 23337,
+              "total_tokens": 49354
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "21x21": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 99.45945945945945,
+          "official_mean_score": 99.45945945945945,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 29557,
+              "reasoning_tokens": 29149,
+              "total_tokens": 55257
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "24x24": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 84.99107991294485,
+          "official_mean_score": 84.99107991294485,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 41607,
+              "reasoning_tokens": 41140,
+              "total_tokens": 67307
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
       "name": "Claude Sonnet 5.5 (medium)",
       "provider": "anthropic",
       "model_id": "claude-sonnet-5-5",
@@ -597,6 +748,157 @@
               "output_tokens": 282772,
               "reasoning_tokens": 282351,
               "total_tokens": 308472
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Claude Sonnet 5.6 (medium)",
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-5-6",
+      "reasoning_label": "effort-medium_thinking-adaptive",
+      "pricing": {
+        "input_per_million": 2.0,
+        "output_per_million": 10.0,
+        "cached_input_per_million": null
+      },
+      "expected_count": 20,
+      "processed_count": 20,
+      "api_success_count": 20,
+      "api_failure_count": 0,
+      "graded_count": 20,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 27.572343585347216,
+      "official_mean_score": 27.572343585347216,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 102800,
+          "cached_input_tokens": 0,
+          "output_tokens": 286372,
+          "reasoning_tokens": 284925,
+          "total_tokens": 389172
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 20,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 35.57404211684674,
+          "official_mean_score": 35.57404211684674,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 40805,
+              "reasoning_tokens": 40581,
+              "total_tokens": 66505
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 39.83454520192408,
+          "official_mean_score": 39.83454520192408,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 69477,
+              "reasoning_tokens": 69135,
+              "total_tokens": 95177
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "21x21": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 17.389589750932885,
+          "official_mean_score": 17.389589750932885,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 79897,
+              "reasoning_tokens": 79488,
+              "total_tokens": 105597
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "24x24": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 17.49119727168516,
+          "official_mean_score": 17.49119727168516,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 96193,
+              "reasoning_tokens": 95721,
+              "total_tokens": 121893
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -13469,6 +13771,686 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S S R L L L R S R R L S R S R L L L R L L R L L R R L R L R S R S L L S L R R L R R L L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3299,
+        "reasoning_tokens": 3249,
+        "total_tokens": 8439
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 48,
+        "actual_action_count": 48,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L R S R L S S L R S R L L R S L R L L R R L L R L L R R S L S R L S L L R R L R R L L R L S S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3614,
+        "reasoning_tokens": 3560,
+        "total_tokens": 8754
+      },
+      "score": 94.23076923076923,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 49,
+        "actual_action_count": 52,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9423076923076923
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S R L L R L S L R L R L L R R L L R R R S L R S S L R L R R R L R L L R L R L L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4236,
+        "reasoning_tokens": 4188,
+        "total_tokens": 9376
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 46,
+        "actual_action_count": 46,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R L S R R L S R L L R L L L R S R R L L L R R L L R R L R R L L L R R L R R R L S L R S R L S L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2462,
+        "reasoning_tokens": 2409,
+        "total_tokens": 7602
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 51,
+        "actual_action_count": 51,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L S L R S L R R L S S L R L L R R L L R R L S L S L R R L L S R L L R R R L R L R L R R L L L L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3181,
+        "reasoning_tokens": 3123,
+        "total_tokens": 8321
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 56,
+        "actual_action_count": 56,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L S R L L R R L R R L R L S R L R L R L L L R R L R L L S R S L R S R L R R S L L R L L R L L R R L S L R R L S S S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6046,
+        "reasoning_tokens": 5984,
+        "total_tokens": 11186
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 60,
+        "actual_action_count": 60,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R L R L R R R L L R L S L S R L L R L L R L R R L R L L R R R L L L R R R L L R L S R R L L L R L L R R L L R R L S S L R R R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3867,
+        "reasoning_tokens": 3799,
+        "total_tokens": 9007
+      },
+      "score": 96.96969696969697,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 64,
+        "actual_action_count": 66,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9696969696969697
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L S S R L R R L L L R L R R L L R L L R R S R R L R L L S R R L L R S R L R L L R R L R S R L L R R L R L S L L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 5469,
+        "reasoning_tokens": 5405,
+        "total_tokens": 10609
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 62,
+        "actual_action_count": 62,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R S S R L L L R R L S S S L R L R R L L R R L R R L R R L L S L L R R L L L R R R L R R L S L R L L R L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4892,
+        "reasoning_tokens": 4831,
+        "total_tokens": 10032
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 59,
+        "actual_action_count": 59,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L L R R S S L L R R L R L L R R L S R R L L R R L L R L L L R R L R L R L L L R R L R L R L R R L L R R L L S R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3380,
+        "reasoning_tokens": 3318,
+        "total_tokens": 8520
+      },
+      "score": 80.32786885245902,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 61,
+        "actual_action_count": 49,
+        "remaining_action_count": 12,
+        "completion_ratio": 0.8032786885245902,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_adjacent_01",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S S L R L L R S S R L L R R R L L R R L L R S R L S R L L R R S R R L L L R L R R L L R L S S R L L R S R L L R L L R R L L R R L S S S L L R R L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6368,
+        "reasoning_tokens": 6288,
+        "total_tokens": 11508
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 78,
+        "actual_action_count": 78,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_adjacent_02",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S R L L R L L R R R L S R L L R L R R L R R L R L R L R L R L R L L S S S R L R L R L L R L S L R R L S S R R L L S L R L R L R S S S L L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6288,
+        "reasoning_tokens": 6213,
+        "total_tokens": 11428
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 73,
+        "actual_action_count": 73,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_opposite_03",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S S L L R R R L R L R L L R L R L R L R R L L R R S L R R L L R L R R L R R R L L L R L R R L L R L S R L L L R R L S S L R R L S R L L R L R R S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6524,
+        "reasoning_tokens": 6448,
+        "total_tokens": 11664
+      },
+      "score": 97.2972972972973,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 72,
+        "actual_action_count": 74,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.972972972972973
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_opposite_04",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S L R R L L R S R L L R R L R L S R L R R L L S R L L L R R L L R S R R S R L L R R L L R R S L S R R L S R L L S R R L L R L L L R R S L S L R S R L L R R L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 5415,
+        "reasoning_tokens": 5331,
+        "total_tokens": 10555
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 82,
+        "actual_action_count": 82,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_same_05",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S R L L R L R L L R S L R R L L R R L R R L L R R R L L L R S R L L R R S L L R L L R R R S L R L R R L R L L L R L R R R L L R R L R L R S R L R L L R R L R L L R L S R R L S L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4962,
+        "reasoning_tokens": 4869,
+        "total_tokens": 10102
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 91,
+        "actual_action_count": 91,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_adjacent_01",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S R L S R R L L R R L L S S R R L R S L S L R L S S L R L R R L L R R L L L R S R L R L R L L L R S L R R L L R R L S R L R R R L R L L L R R R L L R R L L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 7277,
+        "reasoning_tokens": 7195,
+        "total_tokens": 12417
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 80,
+        "actual_action_count": 80,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_adjacent_02",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S L R R R L L R R L S L R R L L L R L R L S R L S R R L L L R R R L L S R R L R L R L R R L R L R L S L R L L R S L R R L R L S L R L L R S L R R L S R L L R L R R L L L R R S R S L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 9046,
+        "reasoning_tokens": 8949,
+        "total_tokens": 14186
+      },
+      "score": 92.63157894736842,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 88,
+        "actual_action_count": 95,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9263157894736842
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_opposite_03",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S R L L L R R R L R L L R R L L R R R L L R S R L L R R L R R L R L L S R L R R L L R S L S L R L R L L R R R L L R S L L S R L S S S R L R S S R L L R L R L S R R L L R L R L L R R L L R L R R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 9785,
+        "reasoning_tokens": 9682,
+        "total_tokens": 14925
+      },
+      "score": 97.02970297029702,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 98,
+        "actual_action_count": 101,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9702970297029703
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_opposite_04",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S S R L L L R R R L R L L R R L R L R R L L R R L R L R L R S L L R S S L L R R L L R L R L L R R S L L R L L R R R L L R S L L R R R R L L R R L L R R R L L R L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6919,
+        "reasoning_tokens": 6831,
+        "total_tokens": 12059
+      },
+      "score": 35.294117647058826,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 85,
+        "actual_action_count": 30,
+        "remaining_action_count": 55,
+        "completion_ratio": 0.35294117647058826,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_same_05",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S R L L R L S S R L R S S R L L R R L S L R R L L R R L R R L L R R L L R S R L S R L S R L L R S R L S R R L L R R L L R R L L R R L L R R L R R L L R L L R R L L L R R S L R L L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 8580,
+        "reasoning_tokens": 8483,
+        "total_tokens": 13720
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 95,
+        "actual_action_count": 95,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
         "name": "Claude Opus 5.5 (medium)",
         "provider": "anthropic",
         "model_id": "claude-opus-5-5",
@@ -14143,6 +15125,686 @@
         "remaining_action_count": 0,
         "completion_ratio": 1.0,
         "efficiency_ratio": 0.9405940594059405
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S S R L L L R S R R L S R S R L L L L R L L R L L R R L R L R R R L L R L R L S L R R L R R L L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 8950,
+        "reasoning_tokens": 8896,
+        "total_tokens": 14090
+      },
+      "score": 39.58333333333333,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 48,
+        "actual_action_count": 19,
+        "remaining_action_count": 29,
+        "completion_ratio": 0.3958333333333333,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R S R R L L S L R S L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2845,
+        "reasoning_tokens": 2828,
+        "total_tokens": 7985
+      },
+      "score": 16.3265306122449,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 49,
+        "actual_action_count": 8,
+        "remaining_action_count": 41,
+        "completion_ratio": 0.16326530612244897,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R L R R L S L R L R L L R R L L R R R S L R S S L R L R R R L L R L R L L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 10105,
+        "reasoning_tokens": 10060,
+        "total_tokens": 15245
+      },
+      "score": 17.96875,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 46,
+        "actual_action_count": 9,
+        "remaining_action_count": 39,
+        "completion_ratio": 0.1875,
+        "efficiency_ratio": 0.9583333333333334
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S R L S R R L S R L L R L L L R S R R L L L R R L L R R L R R L L R R L R R L R R L R L L R R L S L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 10581,
+        "reasoning_tokens": 10527,
+        "total_tokens": 15721
+      },
+      "score": 64.70588235294117,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 51,
+        "actual_action_count": 33,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.6470588235294118,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L S L R S L R R L S S L R L L R R L R R L S L S L R R L S R L L R R L R L R L R R L L L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 8324,
+        "reasoning_tokens": 8270,
+        "total_tokens": 13464
+      },
+      "score": 39.285714285714285,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 56,
+        "actual_action_count": 22,
+        "remaining_action_count": 34,
+        "completion_ratio": 0.39285714285714285,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L S R L L R R L R R L S L R L R R L R L L S R L R L L R R L S L L R L R L R R L S L S R R L R R S L L R L R R L L L R S L R R L S S S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 15672,
+        "reasoning_tokens": 15601,
+        "total_tokens": 20812
+      },
+      "score": 28.546712802768162,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 60,
+        "actual_action_count": 22,
+        "remaining_action_count": 46,
+        "completion_ratio": 0.3235294117647059,
+        "efficiency_ratio": 0.8823529411764706
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R L R L R R R L L R L L S R L L R L L L R L R R L R L L R R R L L L R R L R S L S R R L L L R L L R L R L L R R L S S L R R R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 11540,
+        "reasoning_tokens": 11472,
+        "total_tokens": 16680
+      },
+      "score": 19.100091827364555,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 64,
+        "actual_action_count": 13,
+        "remaining_action_count": 53,
+        "completion_ratio": 0.19696969696969696,
+        "efficiency_ratio": 0.9696969696969697
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L S S R L R R L L L R L R R L L R L L R R S R R L R L L S R R L L R S R L R R L R S R L R L L L R L S R L L R R S S S L L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 19097,
+        "reasoning_tokens": 19028,
+        "total_tokens": 24237
+      },
+      "score": 92.53731343283582,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 62,
+        "actual_action_count": 67,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9253731343283582
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S R S S R L L L R R L S S S L R L R R L L R R L R R L R L L S L L R R L L L R R R L R R L S L R L L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 12241,
+        "reasoning_tokens": 12183,
+        "total_tokens": 17381
+      },
+      "score": 49.152542372881356,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 59,
+        "actual_action_count": 29,
+        "remaining_action_count": 30,
+        "completion_ratio": 0.4915254237288136,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L L R R S L L R S R L R R L L R L R S L S R R L L R R S R L L R L L S R S L R L R L L R R S L L L R R R L S R L L R L R R R L R R S L L S R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 10927,
+        "reasoning_tokens": 10851,
+        "total_tokens": 16067
+      },
+      "score": 9.836065573770492,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 61,
+        "actual_action_count": 6,
+        "remaining_action_count": 55,
+        "completion_ratio": 0.09836065573770492,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_adjacent_01",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S L S L R S S R L L R R R L L S L R R L S R R L L R S R L L R R R L R L L R R L S L L R R S R R L R L L R L S S R L L R S L L R R L L L R R R L R L R L R L S S L L R R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 16208,
+        "reasoning_tokens": 16118,
+        "total_tokens": 21348
+      },
+      "score": 1.282051282051282,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 78,
+        "actual_action_count": 1,
+        "remaining_action_count": 77,
+        "completion_ratio": 0.01282051282051282,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_adjacent_02",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S R L L R L L R R L S R L L R L R L R R L R L R L R L R L L S S S R L R L R L L R S L R R L S S R R L L S L R L S S S S L L R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 13037,
+        "reasoning_tokens": 12969,
+        "total_tokens": 18177
+      },
+      "score": 12.32876712328767,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 73,
+        "actual_action_count": 9,
+        "remaining_action_count": 64,
+        "completion_ratio": 0.1232876712328767,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_opposite_03",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S S L L R R R L R L R L L R L R L R L R R S L R R L S R R L S R L L R R R L R L L S R L L L R L S S L R R L S R L L R L R R S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 20429,
+        "reasoning_tokens": 20363,
+        "total_tokens": 25569
+      },
+      "score": 29.166666666666668,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 72,
+        "actual_action_count": 21,
+        "remaining_action_count": 51,
+        "completion_ratio": 0.2916666666666667,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_opposite_04",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S L R R L L R S R L L R R L R L S R L R L S R L L L S R L R R R S R L L R R L L R R S L R R L L R R L L S R R L L R L L L R R L L R R L S L R R L L R S R S L S L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 15735,
+        "reasoning_tokens": 15650,
+        "total_tokens": 20875
+      },
+      "score": 24.390243902439025,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 82,
+        "actual_action_count": 20,
+        "remaining_action_count": 62,
+        "completion_ratio": 0.24390243902439024,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_21x21_same_05",
+        "width": 21,
+        "height": 21
+      },
+      "output": "S R L L R L R L L R S L R R L L R R R R L L R R R L L L R R R L L R L L L R R L R R S L L R L L R R R S L R L R R L R L L L R L R R R L L R R L R L R S R L R L L R R L R L L R L S S R R L S L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 14488,
+        "reasoning_tokens": 14388,
+        "total_tokens": 19628
+      },
+      "score": 19.78021978021978,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 91,
+        "actual_action_count": 18,
+        "remaining_action_count": 73,
+        "completion_ratio": 0.1978021978021978,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_adjacent_01",
+        "width": 24,
+        "height": 24
+      },
+      "output": "I couldn't trace a complete, verified route from the blue arrow to the red arrow, so I'm not giving a command sequence. A partial or guessed one would likely run into a wall.",
+      "format_valid": false,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6723,
+        "reasoning_tokens": 6663,
+        "total_tokens": 11863
+      },
+      "score": 0.0,
+      "grading": {
+        "success": false,
+        "death": false,
+        "optimal_action_count": 80,
+        "actual_action_count": 0,
+        "remaining_action_count": 80,
+        "completion_ratio": 0.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_adjacent_02",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S L R R R L L R R L L R R S R L L L R L R S R L S R S L L L L R R R L L R R S R L S L L L R S S S L R R L R L S L R L L R L L R S S R L L R L R R S R L L R R S R S L S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 20291,
+        "reasoning_tokens": 20203,
+        "total_tokens": 25431
+      },
+      "score": 15.209876543209877,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 88,
+        "actual_action_count": 14,
+        "remaining_action_count": 76,
+        "completion_ratio": 0.15555555555555556,
+        "efficiency_ratio": 0.9777777777777777
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_opposite_03",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S R L L L R R R L R L L R S R L L R R S L L R R L S S R L R L R R L R R L L L R R R L S L R R R L L R R L S L L R R L R L R L L R R L S L S L R R S L L R L R L L R L L R S L R R R R S R R L S L R S R S L S R R L L L R R L L S R L R S S R S L R L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 25453,
+        "reasoning_tokens": 25326,
+        "total_tokens": 30593
+      },
+      "score": 13.26530612244898,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 98,
+        "actual_action_count": 13,
+        "remaining_action_count": 85,
+        "completion_ratio": 0.1326530612244898,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_opposite_04",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S S R L L L R R R L R L L R R L R L R R L L R R L R L L L R S S L L R R L L R L L R R S L L R L L R R R L R L L R S L L R R L L R R R R L L R L L R R R L L R L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 22261,
+        "reasoning_tokens": 22174,
+        "total_tokens": 27401
+      },
+      "score": 32.94117647058823,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 85,
+        "actual_action_count": 28,
+        "remaining_action_count": 57,
+        "completion_ratio": 0.32941176470588235,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_t2_24x24_same_05",
+        "width": 24,
+        "height": 24
+      },
+      "output": "S S R L L R S L L R R S S R L R R S S L R R L L R L L R L R L L R L R L R L S L R R L L L R R R L L R R L S R L L L R S L R R S R L S R R R L L R R L R L L R R L L R R R L L L R L R S L R L L L R R S L R L L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 21465,
+        "reasoning_tokens": 21355,
+        "total_tokens": 26605
+      },
+      "score": 26.039627222178712,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 95,
+        "actual_action_count": 35,
+        "remaining_action_count": 78,
+        "completion_ratio": 0.30973451327433627,
+        "efficiency_ratio": 0.8407079646017699
       }
     },
     {

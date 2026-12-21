@@ -2,8 +2,8 @@
   "schema_version": 2,
   "scoring_version": 4,
   "status": "completed",
-  "expected_result_count": 1650,
-  "processed_result_count": 1650,
+  "expected_result_count": 1740,
+  "processed_result_count": 1740,
   "models": [
     {
       "name": "Claude Fable 5 (medium)",
@@ -1662,6 +1662,213 @@
       }
     },
     {
+      "name": "Claude Opus 5.6 (medium)",
+      "provider": "anthropic",
+      "model_id": "claude-opus-5-6",
+      "reasoning_label": "effort-medium_thinking-adaptive",
+      "pricing": {
+        "input_per_million": 4.0,
+        "output_per_million": 20.0,
+        "cached_input_per_million": null
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 30,
+      "api_failure_count": 0,
+      "graded_count": 30,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 95.71742333731581,
+      "official_mean_score": 95.71742333731581,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 154200,
+          "cached_input_tokens": 0,
+          "output_tokens": 36501,
+          "reasoning_tokens": 35502,
+          "total_tokens": 190701
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 30,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 97.41935483870968,
+          "official_mean_score": 97.41935483870968,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 8450,
+              "reasoning_tokens": 8325,
+              "total_tokens": 34150
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 98.36666666666667,
+          "official_mean_score": 98.36666666666667,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 9344,
+              "reasoning_tokens": 9213,
+              "total_tokens": 35044
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 98.51851851851852,
+          "official_mean_score": 98.51851851851852,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 8716,
+              "reasoning_tokens": 8587,
+              "total_tokens": 34416
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 80.0,
+          "official_mean_score": 80.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 2013,
+              "reasoning_tokens": 1557,
+              "total_tokens": 27713
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 2701,
+              "reasoning_tokens": 2643,
+              "total_tokens": 28401
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 5277,
+              "reasoning_tokens": 5177,
+              "total_tokens": 30977
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
       "name": "Claude Sonnet 5 (medium)",
       "provider": "anthropic",
       "model_id": "claude-sonnet-5",
@@ -2063,6 +2270,213 @@
               "output_tokens": 19391,
               "reasoning_tokens": 19280,
               "total_tokens": 45091
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Claude Sonnet 5.6 (medium)",
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-5-6",
+      "reasoning_label": "effort-medium_thinking-adaptive",
+      "pricing": {
+        "input_per_million": 2.0,
+        "output_per_million": 10.0,
+        "cached_input_per_million": null
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 30,
+      "api_failure_count": 0,
+      "graded_count": 30,
+      "processing_rate": 1.0,
+      "api_success_rate": 1.0,
+      "coverage": 1.0,
+      "provisional_mean_score": 95.1875645352579,
+      "official_mean_score": 95.1875645352579,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 154200,
+          "cached_input_tokens": 0,
+          "output_tokens": 93123,
+          "reasoning_tokens": 92521,
+          "total_tokens": 247323
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 30,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 86.66666666666666,
+          "official_mean_score": 86.66666666666666,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 19921,
+              "reasoning_tokens": 19796,
+              "total_tokens": 45621
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 95.05253456221199,
+          "official_mean_score": 95.05253456221199,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 23430,
+              "reasoning_tokens": 23294,
+              "total_tokens": 49130
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 91.71387829036112,
+          "official_mean_score": 91.71387829036112,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 27576,
+              "reasoning_tokens": 27440,
+              "total_tokens": 53276
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 3637,
+              "reasoning_tokens": 3593,
+              "total_tokens": 29337
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": 100.0,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 5904,
+              "reasoning_tokens": 5846,
+              "total_tokens": 31604
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 5,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 5,
+          "api_failure_count": 0,
+          "graded_count": 5,
+          "processing_rate": 1.0,
+          "api_success_rate": 1.0,
+          "coverage": 1.0,
+          "provisional_mean_score": 97.6923076923077,
+          "official_mean_score": 97.6923076923077,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 25700,
+              "cached_input_tokens": 0,
+              "output_tokens": 12655,
+              "reasoning_tokens": 12552,
+              "total_tokens": 38355
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -8114,21 +8528,21 @@
       },
       "expected_count": 30,
       "processed_count": 30,
-      "api_success_count": 10,
-      "api_failure_count": 20,
-      "graded_count": 10,
+      "api_success_count": 11,
+      "api_failure_count": 19,
+      "graded_count": 11,
       "processing_rate": 1.0,
-      "api_success_rate": 0.3333333333333333,
-      "coverage": 0.3333333333333333,
-      "provisional_mean_score": 95.79856630824372,
+      "api_success_rate": 0.36666666666666664,
+      "coverage": 0.36666666666666664,
+      "provisional_mean_score": 96.18051482567611,
       "official_mean_score": null,
       "token_usage": {
         "totals": {
-          "input_tokens": 13940,
+          "input_tokens": 15334,
           "cached_input_tokens": 0,
-          "output_tokens": 166542,
-          "reasoning_tokens": 166329,
-          "total_tokens": 180482
+          "output_tokens": 168929,
+          "reasoning_tokens": 168709,
+          "total_tokens": 184263
         },
         "missing_counts": {
           "input_tokens": 0,
@@ -8226,21 +8640,21 @@
         "4x4": {
           "expected_count": 5,
           "processed_count": 5,
-          "api_success_count": 1,
-          "api_failure_count": 4,
-          "graded_count": 1,
+          "api_success_count": 2,
+          "api_failure_count": 3,
+          "graded_count": 2,
           "processing_rate": 1.0,
-          "api_success_rate": 0.2,
-          "coverage": 0.2,
+          "api_success_rate": 0.4,
+          "coverage": 0.4,
           "provisional_mean_score": 100.0,
           "official_mean_score": null,
           "token_usage": {
             "totals": {
-              "input_tokens": 1394,
+              "input_tokens": 2788,
               "cached_input_tokens": 0,
-              "output_tokens": 2612,
-              "reasoning_tokens": 2605,
-              "total_tokens": 4006
+              "output_tokens": 4999,
+              "reasoning_tokens": 4985,
+              "total_tokens": 7787
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -8297,6 +8711,213 @@
               "output_tokens": 9601,
               "reasoning_tokens": 9585,
               "total_tokens": 10995
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Gemini Helium (medium)",
+      "provider": "google",
+      "model_id": "gemini-helium",
+      "reasoning_label": "level-medium",
+      "pricing": {
+        "input_per_million": 1.5,
+        "output_per_million": 7.5,
+        "cached_input_per_million": 0.075
+      },
+      "expected_count": 30,
+      "processed_count": 30,
+      "api_success_count": 2,
+      "api_failure_count": 28,
+      "graded_count": 2,
+      "processing_rate": 1.0,
+      "api_success_rate": 0.06666666666666667,
+      "coverage": 0.06666666666666667,
+      "provisional_mean_score": 100.0,
+      "official_mean_score": null,
+      "token_usage": {
+        "totals": {
+          "input_tokens": 2788,
+          "cached_input_tokens": 0,
+          "output_tokens": 4496,
+          "reasoning_tokens": 4482,
+          "total_tokens": 7284
+        },
+        "missing_counts": {
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "reasoning_tokens": 0,
+          "total_tokens": 0
+        }
+      },
+      "by_maze_size": {
+        "12x12": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 0,
+          "api_failure_count": 5,
+          "graded_count": 0,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.0,
+          "coverage": 0.0,
+          "provisional_mean_score": null,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "15x15": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 0,
+          "api_failure_count": 5,
+          "graded_count": 0,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.0,
+          "coverage": 0.0,
+          "provisional_mean_score": null,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "18x18": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 0,
+          "api_failure_count": 5,
+          "graded_count": 0,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.0,
+          "coverage": 0.0,
+          "provisional_mean_score": null,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "4x4": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 2,
+          "api_failure_count": 3,
+          "graded_count": 2,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.4,
+          "coverage": 0.4,
+          "provisional_mean_score": 100.0,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 2788,
+              "cached_input_tokens": 0,
+              "output_tokens": 4496,
+              "reasoning_tokens": 4482,
+              "total_tokens": 7284
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "6x6": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 0,
+          "api_failure_count": 5,
+          "graded_count": 0,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.0,
+          "coverage": 0.0,
+          "provisional_mean_score": null,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            },
+            "missing_counts": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
+            }
+          }
+        },
+        "9x9": {
+          "expected_count": 5,
+          "processed_count": 5,
+          "api_success_count": 0,
+          "api_failure_count": 5,
+          "graded_count": 0,
+          "processing_rate": 1.0,
+          "api_success_rate": 0.0,
+          "coverage": 0.0,
+          "provisional_mean_score": null,
+          "official_mean_score": null,
+          "token_usage": {
+            "totals": {
+              "input_tokens": 0,
+              "cached_input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0,
+              "total_tokens": 0
             },
             "missing_counts": {
               "input_tokens": 0,
@@ -38935,7 +39556,7 @@
       }
     },
     {
-      "status": "api_failure",
+      "status": "success",
       "scoring_version": 4,
       "model": {
         "name": "Gemini 4 Neon (medium)",
@@ -38948,17 +39569,25 @@
         "width": 4,
         "height": 4
       },
-      "output": null,
-      "format_valid": null,
+      "output": "S R L R R L",
+      "format_valid": true,
       "token_usage": {
-        "input_tokens": null,
-        "cached_input_tokens": null,
-        "output_tokens": null,
-        "reasoning_tokens": null,
-        "total_tokens": null
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 2387,
+        "reasoning_tokens": 2380,
+        "total_tokens": 3781
       },
-      "score": null,
-      "grading": null
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
     },
     {
       "status": "api_failure",
@@ -39741,6 +40370,802 @@
         "name": "Gemini 4 Neon (medium)",
         "provider": "google",
         "model_id": "gemini-4-neon",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 2373,
+        "reasoning_tokens": 2366,
+        "total_tokens": 3767
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 1394,
+        "cached_input_tokens": 0,
+        "output_tokens": 2123,
+        "reasoning_tokens": 2116,
+        "total_tokens": 3517
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
+        "reasoning_label": "level-medium"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": null,
+      "format_valid": null,
+      "token_usage": {
+        "input_tokens": null,
+        "cached_input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "score": null,
+      "grading": null
+    },
+    {
+      "status": "api_failure",
+      "scoring_version": 4,
+      "model": {
+        "name": "Gemini Helium (medium)",
+        "provider": "google",
+        "model_id": "gemini-helium",
         "reasoning_label": "level-medium"
       },
       "maze": {
@@ -60164,6 +61589,1026 @@
       "status": "success",
       "scoring_version": 4,
       "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 373,
+        "reasoning_tokens": 365,
+        "total_tokens": 5513
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
+      },
+      "output": "The maze is a 4x4 grid with cell boundaries at 374, 670, 966, 1262 and 1558. Cells are written as (row, column).\n\n**Walls**\n- Vertical at x=670: row 1.\n- Vertical at x=966: rows 1 and 3.\n- Vertical at x=1262: rows 0 and 2.\n- Horizontal at y=670: column 2.\n- Horizontal at y=966: column 1.\n- Horizontal at y=1262: column 0.\n\n**Route**\n1. Enter (0,0) facing east: S. This cell is open to the east and south, so it is a junction.\n2. Turn south: R. Move to (1,0), which has walls on both the west and east sides, so it is a corridor and is traversed automatically to (2,0).\n3. At (2,0), the south side is walled and the east side is open, so it is a corner. Facing south, turning east is L. Move to (2,1).\n4. At (2,1), the north side is walled, and east and south are open. Facing east, turning south is R. Move to (3,1).\n5. At (3,1), the east side is walled and the west side is open. Facing south, turning west is R. Move to (3,0).\n6. At (3,0), the exit is to the south. Facing west, turning south is L.\n\nS R L R R L",
+      "format_valid": false,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 420,
+        "reasoning_tokens": 0,
+        "total_tokens": 5560
+      },
+      "score": 0.0,
+      "grading": {
+        "success": false,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 0,
+        "remaining_action_count": 6,
+        "completion_ratio": 0.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 333,
+        "reasoning_tokens": 325,
+        "total_tokens": 5473
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 432,
+        "reasoning_tokens": 422,
+        "total_tokens": 5572
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S S R L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 455,
+        "reasoning_tokens": 445,
+        "total_tokens": 5595
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L R L S S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 522,
+        "reasoning_tokens": 509,
+        "total_tokens": 5662
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 11,
+        "actual_action_count": 11,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R L L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 421,
+        "reasoning_tokens": 411,
+        "total_tokens": 5561
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S L R S S L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 526,
+        "reasoning_tokens": 515,
+        "total_tokens": 5666
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 9,
+        "actual_action_count": 9,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L L R S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 708,
+        "reasoning_tokens": 694,
+        "total_tokens": 5848
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 12,
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 524,
+        "reasoning_tokens": 514,
+        "total_tokens": 5664
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L S R R L L R L S R R L L S R L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1230,
+        "reasoning_tokens": 1205,
+        "total_tokens": 6370
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 23,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R R L S S L S L L R L R R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1331,
+        "reasoning_tokens": 1309,
+        "total_tokens": 6471
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 20,
+        "actual_action_count": 20,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L R R L S S S R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 806,
+        "reasoning_tokens": 790,
+        "total_tokens": 5946
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 14,
+        "actual_action_count": 14,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L R L R L R S R L R L R L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1040,
+        "reasoning_tokens": 1020,
+        "total_tokens": 6180
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R L R R L L R R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 870,
+        "reasoning_tokens": 853,
+        "total_tokens": 6010
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 15,
+        "actual_action_count": 15,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L R L S L R S R L R S R L R L R L R S S R L S R L R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2279,
+        "reasoning_tokens": 2246,
+        "total_tokens": 7419
+      },
+      "score": 87.09677419354838,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 27,
+        "actual_action_count": 31,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8709677419354839
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S R R L L R R L L L R S R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1198,
+        "reasoning_tokens": 1178,
+        "total_tokens": 6338
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L R R L R L L R R L L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1422,
+        "reasoning_tokens": 1402,
+        "total_tokens": 6562
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S R S L S S L S S R S S L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1212,
+        "reasoning_tokens": 1192,
+        "total_tokens": 6352
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S S S R R L L R S S L L R S L L R R L L R L L R R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2339,
+        "reasoning_tokens": 2307,
+        "total_tokens": 7479
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 30,
+        "actual_action_count": 30,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R L R R L L R R L L S S S S S R L S S R L R L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2210,
+        "reasoning_tokens": 2179,
+        "total_tokens": 7350
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 29,
+        "actual_action_count": 29,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S R S L R L S R L R L S R L R S R L L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2008,
+        "reasoning_tokens": 1982,
+        "total_tokens": 7148
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 24,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L S L R S R L L S S R L R R L L R R S L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1614,
+        "reasoning_tokens": 1588,
+        "total_tokens": 6754
+      },
+      "score": 95.83333333333334,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 24,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9583333333333334
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S R L R L S R S S L L R R L S R L S S R S L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2086,
+        "reasoning_tokens": 2059,
+        "total_tokens": 7226
+      },
+      "score": 96.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 25,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.96
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L R R L R L L R S R L L R R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1426,
+        "reasoning_tokens": 1405,
+        "total_tokens": 6566
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 19,
+        "actual_action_count": 19,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S L R R L L R R L L R S S L S R L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1961,
+        "reasoning_tokens": 1937,
+        "total_tokens": 7101
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 22,
+        "actual_action_count": 22,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S L L R R L R L R S L L R L R R L L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1802,
+        "reasoning_tokens": 1779,
+        "total_tokens": 6942
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 21,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R S S L R L R S S S L R S R S L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1295,
+        "reasoning_tokens": 1272,
+        "total_tokens": 6435
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 21,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R L R L L R R L L R R L L R R L L R R R L L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1751,
+        "reasoning_tokens": 1722,
+        "total_tokens": 6891
+      },
+      "score": 92.5925925925926,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 25,
+        "actual_action_count": 27,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9259259259259259
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Opus 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R R L L R L R L R S R L S L R L R R S L L R S R L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1907,
+        "reasoning_tokens": 1877,
+        "total_tokens": 7047
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 28,
+        "actual_action_count": 28,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
         "name": "Claude Opus 5.5 (medium)",
         "provider": "anthropic",
         "model_id": "claude-opus-5-5",
@@ -63218,6 +65663,1026 @@
         "remaining_action_count": 26,
         "completion_ratio": 0.07142857142857142,
         "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_01",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S L R L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 632,
+        "reasoning_tokens": 624,
+        "total_tokens": 5772
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_adjacent_02",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 730,
+        "reasoning_tokens": 722,
+        "total_tokens": 5870
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_03",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 698,
+        "reasoning_tokens": 690,
+        "total_tokens": 5838
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 6,
+        "actual_action_count": 6,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_opposite_04",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S R L R L S L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 670,
+        "reasoning_tokens": 660,
+        "total_tokens": 5810
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_04x04_same_05",
+        "width": 4,
+        "height": 4
+      },
+      "output": "S S R L R R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 907,
+        "reasoning_tokens": 897,
+        "total_tokens": 6047
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_01",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L R L S S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1083,
+        "reasoning_tokens": 1070,
+        "total_tokens": 6223
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 11,
+        "actual_action_count": 11,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_adjacent_02",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L R L L S S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 904,
+        "reasoning_tokens": 894,
+        "total_tokens": 6044
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_03",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S L R S S L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1128,
+        "reasoning_tokens": 1117,
+        "total_tokens": 6268
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 9,
+        "actual_action_count": 9,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_opposite_04",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S R L L R S L R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1683,
+        "reasoning_tokens": 1669,
+        "total_tokens": 6823
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 12,
+        "actual_action_count": 12,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_06x06_same_05",
+        "width": 6,
+        "height": 6
+      },
+      "output": "S S R L L S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1106,
+        "reasoning_tokens": 1096,
+        "total_tokens": 6246
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 8,
+        "actual_action_count": 8,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_01",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L R S S S R S L S R R L R S S L L S R L L R R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3300,
+        "reasoning_tokens": 3272,
+        "total_tokens": 8440
+      },
+      "score": 88.46153846153845,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 26,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8846153846153846
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_adjacent_02",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R R L S S L S L L R L R R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2944,
+        "reasoning_tokens": 2922,
+        "total_tokens": 8084
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 20,
+        "actual_action_count": 20,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_03",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S S L R R L S S S R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2122,
+        "reasoning_tokens": 2106,
+        "total_tokens": 7262
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 14,
+        "actual_action_count": 14,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_opposite_04",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S L R L R L R S R L R L R L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2502,
+        "reasoning_tokens": 2482,
+        "total_tokens": 7642
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_09x09_same_05",
+        "width": 9,
+        "height": 9
+      },
+      "output": "S R L R L R R L L R R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 1787,
+        "reasoning_tokens": 1770,
+        "total_tokens": 6927
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 15,
+        "actual_action_count": 15,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_01",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S L R L S L R S R R L L S R R L L R S S R S L R L S R L L R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6637,
+        "reasoning_tokens": 6604,
+        "total_tokens": 11777
+      },
+      "score": 33.33333333333333,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 27,
+        "actual_action_count": 9,
+        "remaining_action_count": 18,
+        "completion_ratio": 0.3333333333333333,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_adjacent_02",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S R R L L R R L L L R S R R L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2903,
+        "reasoning_tokens": 2883,
+        "total_tokens": 8043
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_03",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S L R R L R L L R R L L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2770,
+        "reasoning_tokens": 2750,
+        "total_tokens": 7910
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_opposite_04",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S R S L S S L S S R S S L R L R L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 2390,
+        "reasoning_tokens": 2370,
+        "total_tokens": 7530
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 18,
+        "actual_action_count": 18,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_12x12_same_05",
+        "width": 12,
+        "height": 12
+      },
+      "output": "S S S S R R L L R S S L L R S L L R R L L L R R L R L S R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 5221,
+        "reasoning_tokens": 5189,
+        "total_tokens": 10361
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 30,
+        "actual_action_count": 30,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_01",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S R L L S R S S R L S R L R R L R R L L S L R S L R L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4949,
+        "reasoning_tokens": 4916,
+        "total_tokens": 10089
+      },
+      "score": 93.54838709677419,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 29,
+        "actual_action_count": 31,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9354838709677419
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_adjacent_02",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L S S R S L R L S R L R S S S L R S S L L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 7051,
+        "reasoning_tokens": 7024,
+        "total_tokens": 12191
+      },
+      "score": 96.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 25,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.96
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_03",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L S L R S R L L S S R R L R R L L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3194,
+        "reasoning_tokens": 3169,
+        "total_tokens": 8334
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 23,
+        "actual_action_count": 23,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_opposite_04",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S S S L R R L L R R L L R L R R S L R L L R R R L L R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4888,
+        "reasoning_tokens": 4858,
+        "total_tokens": 10028
+      },
+      "score": 85.71428571428571,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 24,
+        "actual_action_count": 28,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8571428571428571
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_15x15_same_05",
+        "width": 15,
+        "height": 15
+      },
+      "output": "S L R R L R R L R L L R S R L L R R S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 3348,
+        "reasoning_tokens": 3327,
+        "total_tokens": 8488
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 19,
+        "actual_action_count": 19,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_01",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S L R R L L R R L R S L L R S L R L R L L R L R R L",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 5422,
+        "reasoning_tokens": 5393,
+        "total_tokens": 10562
+      },
+      "score": 81.48148148148148,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 22,
+        "actual_action_count": 27,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.8148148148148148
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_adjacent_02",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S S S S L R L S S S L R L R L R S L S R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4765,
+        "reasoning_tokens": 4742,
+        "total_tokens": 9905
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 21,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_03",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S L R S S L R L R S S S L R S R S L R L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 4440,
+        "reasoning_tokens": 4417,
+        "total_tokens": 9580
+      },
+      "score": 100.0,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 21,
+        "actual_action_count": 21,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 1.0
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_opposite_04",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S S S L R L R L R R L L R S S R L S R L S R R L L L R",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6416,
+        "reasoning_tokens": 6387,
+        "total_tokens": 11556
+      },
+      "score": 92.5925925925926,
+      "grading": {
+        "success": true,
+        "death": false,
+        "optimal_action_count": 25,
+        "actual_action_count": 27,
+        "remaining_action_count": 0,
+        "completion_ratio": 1.0,
+        "efficiency_ratio": 0.9259259259259259
+      }
+    },
+    {
+      "status": "success",
+      "scoring_version": 4,
+      "model": {
+        "name": "Claude Sonnet 5.6 (medium)",
+        "provider": "anthropic",
+        "model_id": "claude-sonnet-5-6",
+        "reasoning_label": "effort-medium_thinking-adaptive"
+      },
+      "maze": {
+        "maze_id": "maze_18x18_same_05",
+        "width": 18,
+        "height": 18
+      },
+      "output": "S R R L L S S S R L R S S L L R R L R S S R L R S L R S L S",
+      "format_valid": true,
+      "token_usage": {
+        "input_tokens": 5140,
+        "cached_input_tokens": null,
+        "output_tokens": 6533,
+        "reasoning_tokens": 6501,
+        "total_tokens": 11673
+      },
+      "score": 84.49531737773152,
+      "grading": {
+        "success": false,
+        "death": true,
+        "optimal_action_count": 28,
+        "actual_action_count": 29,
+        "remaining_action_count": 2,
+        "completion_ratio": 0.9354838709677419,
+        "efficiency_ratio": 0.9032258064516129
       }
     },
     {

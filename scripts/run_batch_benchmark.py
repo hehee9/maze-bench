@@ -17,6 +17,7 @@ from dotenv import load_dotenv
 from PIL import Image
 
 from benchmark_paths import resolve_tier_paths
+from api_clients import GEMINI_DEFAULT_OUTPUT_TOKENS
 from anthropic_batch_client import AnthropicBatchProvider
 from gemini_batch_client import GeminiBatchProvider
 from batch_api import (
@@ -193,7 +194,16 @@ def _estimate_standard_cost(
             image_tokens = max(1, math.ceil((image.width * image.height) / 750))
         estimated_input_tokens += prompt_tokens + image_tokens
 
-    maximum_output_tokens = len(mazes) * model.max_output_tokens
+    configured_output_limit = model.max_output_tokens
+    if configured_output_limit is None:
+        configured_output_limit = GEMINI_DEFAULT_OUTPUT_TOKENS
+        output_token_note = (
+            f"output tokens use the Gemini API default "
+            f"({GEMINI_DEFAULT_OUTPUT_TOKENS} tokens). "
+        )
+    else:
+        output_token_note = "output tokens use the configured maximum. "
+    maximum_output_tokens = len(mazes) * configured_output_limit
     pricing = model.pricing_dict()
     input_rate = pricing["input_per_million"]
     output_rate = pricing["output_per_million"]
@@ -211,7 +221,7 @@ def _estimate_standard_cost(
         "estimated_max_cost_usd": estimated_max_cost,
         "estimate_note": (
             "Input tokens use an image-area and character-count estimate; "
-            "output tokens use the configured maximum. Batch discounts are excluded."
+            f"{output_token_note}Batch discounts are excluded."
         ),
     }
 

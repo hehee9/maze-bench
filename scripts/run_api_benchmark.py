@@ -20,6 +20,7 @@ from benchmark_paths import resolve_tier_paths
 from api_clients import (
     APIClientError,
     APIResult,
+    GEMINI_DEFAULT_OUTPUT_TOKENS,
     ModelConfig,
     create_client,
     reasoning_label,
@@ -475,6 +476,7 @@ def read_current_task_record(
 def read_compatible_record(
     task: BenchmarkTask,
     prompt_hash: str,
+    preserve_historical_default_limit: bool = False,
 ) -> Optional[Dict[str, Any]]:
     expected_model = task.model.public_dict()
     for path in _result_record_paths(task):
@@ -497,6 +499,14 @@ def read_compatible_record(
         ):
             stored_limit = record_model.get("max_output_tokens")
             expected_limit = expected_model["max_output_tokens"]
+            default_gemini_limit = (
+                expected_limit is None
+                and task.model.provider == "google"
+                and task.model.model_id.startswith("gemini-")
+            )
+            effective_limit = (
+                GEMINI_DEFAULT_OUTPUT_TOKENS if default_gemini_limit else expected_limit
+            )
             response = record.get("response") or {}
             usage = response.get("usage") or {}
             output_tokens = usage.get(
@@ -504,11 +514,17 @@ def read_compatible_record(
                 response.get("output_tokens"),
             )
             model_matches = (
-                record_is_api_success(record)
-                and type(stored_limit) is int
-                and stored_limit > expected_limit
-                and type(output_tokens) is int
-                and output_tokens <= expected_limit
+                type(stored_limit) is int
+                and type(effective_limit) is int
+                and stored_limit > effective_limit
+                and (
+                    (default_gemini_limit and preserve_historical_default_limit)
+                    or (
+                        record_is_api_success(record)
+                        and type(output_tokens) is int
+                        and output_tokens <= effective_limit
+                    )
+                )
             )
         maze = record.get("maze") or {}
         prompt = record.get("prompt") or {}
@@ -542,7 +558,9 @@ def select_aggregate_tasks(
             for maze in mazes
         ]
         if model.name in selected_names or any(
-            read_compatible_record(task, prompt_hash) is not None
+            read_compatible_record(
+                task, prompt_hash, preserve_historical_default_limit=True
+            ) is not None
             for task in model_tasks
         ):
             aggregate_models.append((model, model_tasks))
@@ -573,7 +591,11 @@ def read_aggregate_record(
             return current
     if prompt_hash is None:
         return None
-    return read_compatible_record(task, prompt_hash)
+    return read_compatible_record(
+        task,
+        prompt_hash,
+        preserve_historical_default_limit=not (model_is_active and maze_is_active),
+    )
 
 
 def sum_tokens(records: Iterable[Dict[str, Any]]) -> Dict[str, Any]:

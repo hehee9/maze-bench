@@ -22,6 +22,7 @@ SUPPORTED_PROVIDERS = {
     "google",
     "anthropic",
 }
+GEMINI_DEFAULT_OUTPUT_TOKENS = 65_536
 SUPPORTED_IMAGE_URL_MODES = {"data_url", "raw_base64"}
 
 
@@ -144,7 +145,7 @@ class ModelConfig:
     provider: str
     model_id: str
     api_key_env: str
-    max_output_tokens: int = 4096
+    max_output_tokens: Optional[int] = 4096
     rate_limit_rpm: int = 10
     timeout_seconds: float = 1800.0
     base_url: Optional[str] = None
@@ -167,6 +168,13 @@ class ModelConfig:
         if unknown:
             raise ValueError(f"Unknown model config fields: {', '.join(unknown)}")
         values = dict(data)
+        if (
+            "max_output_tokens" not in values
+            and values.get("provider") == "google"
+            and isinstance(values.get("model_id"), str)
+            and values["model_id"].startswith("gemini-")
+        ):
+            values["max_output_tokens"] = None
         values["pricing"] = ModelPricing.from_dict(data.get("pricing"))
         try:
             config = cls(**values)
@@ -197,10 +205,17 @@ class ModelConfig:
             if value is not None and not isinstance(value, str):
                 raise ValueError(f"{field_name} must be a string or null")
 
-        positive_ints = {
-            "max_output_tokens": self.max_output_tokens,
-            "rate_limit_rpm": self.rate_limit_rpm,
-        }
+        if self.max_output_tokens is None:
+            if self.provider != "google" or not self.model_id.startswith("gemini-"):
+                raise ValueError("max_output_tokens must be a positive integer")
+        elif (
+            isinstance(self.max_output_tokens, bool)
+            or not isinstance(self.max_output_tokens, int)
+            or self.max_output_tokens < 1
+        ):
+            raise ValueError("max_output_tokens must be a positive integer")
+
+        positive_ints = {"rate_limit_rpm": self.rate_limit_rpm}
         optional_positive_ints = {
             "thinking_budget": self.thinking_budget,
             "thinking_budget_tokens": self.thinking_budget_tokens,
@@ -697,10 +712,10 @@ def _build_google_request(
             }
         ],
         # "service_tier": "flex",
-        "generationConfig": {
-            "maxOutputTokens": model.max_output_tokens,
-        },
+        "generationConfig": {},
     }
+    if model.max_output_tokens is not None:
+        body["generationConfig"]["maxOutputTokens"] = model.max_output_tokens
     thinking_config: Dict[str, Any] = {}
     if model.thinking_level:
         thinking_config["thinkingLevel"] = model.thinking_level
@@ -797,9 +812,11 @@ class GoogleClient(BaseAPIClient):
 
     def send(self, prompt: str, image_path: str | Path) -> APIResult:
         body = _build_google_request(self.config, prompt, image_path)
+        streaming = self.config.model_id.startswith("gemini-")
+        method = "streamGenerateContent?alt=sse" if streaming else "generateContent"
         endpoint = (
             f"{self.MODEL_URL_PREFIX}"
-            f"{quote(self.config.model_id, safe='')}:generateContent"
+            f"{quote(self.config.model_id, safe='')}:{method}"
         )
         headers = {
             "x-goog-api-key": self.api_key,
@@ -814,14 +831,46 @@ class GoogleClient(BaseAPIClient):
                 if continuation_token is not None
                 else body
             )
+            options = {"stream": True} if streaming else {}
             response = self._post(
-                endpoint,
-                headers=headers,
-                json=request_body,
-                timeout=(10, self.config.timeout_seconds),
+                endpoint, headers=headers, json=request_body,
+                timeout=(10, self.config.timeout_seconds), **options,
             )
-            _raise_for_status(response)
-            data = response.json()
+            if streaming:
+                data: Dict[str, Any] = {}
+                candidate: Dict[str, Any] = {}
+                parts: List[Dict[str, Any]] = []
+                has_candidate = False
+                try:
+                    _raise_for_status(response)
+                    for line in response.iter_lines():
+                        chunk = _json_from_sse_line(line)
+                        if chunk is None:
+                            continue
+                        if "error" in chunk:
+                            raise APIClientError(f"Gemini stream error: {chunk['error']}")
+                        for key in ("responseId", "modelVersion", "promptFeedback", "usageMetadata"):
+                            if key in chunk:
+                                data[key] = chunk[key]
+                        candidates = chunk.get("candidates") or []
+                        if candidates:
+                            has_candidate = True
+                            current = candidates[0]
+                            parts.extend((current.get("content") or {}).get("parts") or [])
+                            candidate.update({key: value for key, value in current.items() if key != "content"})
+                finally:
+                    response.close()
+                if has_candidate:
+                    candidate["content"] = {"parts": parts}
+                    data["candidates"] = [candidate]
+                reason = candidate.get("finishReason")
+                if reason in {"SAFETY", "RECITATION", "BLOCKLIST", "PROHIBITED_CONTENT", "IMAGE_SAFETY"}:
+                    raise APIClientError(f"Gemini candidate blocked: {reason}")
+                if not reason and has_candidate:
+                    raise APIClientError("Gemini stream ended without finishReason")
+            else:
+                _raise_for_status(response)
+                data = response.json()
             if not isinstance(data, dict):
                 raise APIClientError("Gemini returned a non-object JSON response")
             result = _parse_google_response(data)
@@ -837,6 +886,7 @@ class GoogleClient(BaseAPIClient):
             if (
                 result.stop_reason != "CONTINUATION"
                 or continuation_token is None
+                or self.config.max_output_tokens is None
                 or sum(item.output_tokens or 0 for item in results)
                 >= self.config.max_output_tokens
             ):
