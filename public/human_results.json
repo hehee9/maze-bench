@@ -2,17 +2,17 @@
   "schema_version": 2,
   "scoring_version": 4,
   "site_url": "https://play-maze-bench.hehee9.chatgpt.site",
-  "updated_at": "2026-12-12T03:28:46Z",
+  "updated_at": "2026-12-22T01:30:21Z",
   "model": {
     "version": "participant-joint-beta-gamma-bounded-v1",
     "catalog_id": "catalog-9c11b007456847a4946a69e28b179de28eaef730377df09baf9bfba1eb7bbb28",
-    "cutoff": "2026-12-12T03:27:30.658Z",
+    "cutoff": "2026-12-22T01:28:28.263Z",
     "imputations": 2000
   },
   "tiers": {
     "1": {
-      "participant_count": 680,
-      "attempt_count": 2803,
+      "participant_count": 705,
+      "attempt_count": 2854,
       "aggregates": {
         "size_combinations": {
           "4x4": {
@@ -24,10 +24,10 @@
               "maze_04x04_opposite_04",
               "maze_04x04_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 63.94369576577211,
-            "p05_score": 27.89558116658789,
-            "p95_score": 94.61646720960873
+            "participant_count": 705,
+            "median_score": 63.783648558073416,
+            "p05_score": 27.836361494175833,
+            "p95_score": 94.34632495541241
           },
           "6x6": {
             "status": "ready",
@@ -38,10 +38,10 @@
               "maze_06x06_opposite_04",
               "maze_06x06_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 62.55540364974996,
-            "p05_score": 27.7121721573398,
-            "p95_score": 92.56156500802864
+            "participant_count": 705,
+            "median_score": 62.224097268451615,
+            "p05_score": 27.49646253321496,
+            "p95_score": 92.20115816813065
           },
           "9x9": {
             "status": "ready",
@@ -52,10 +52,10 @@
               "maze_09x09_opposite_04",
               "maze_09x09_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.0240724882436,
-            "p05_score": 17.674177661372514,
-            "p95_score": 85.74564041544727
+            "participant_count": 705,
+            "median_score": 50.53489382170213,
+            "p05_score": 17.53988639667413,
+            "p95_score": 85.14107106961465
           },
           "12x12": {
             "status": "ready",
@@ -66,10 +66,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 45.15551691121051,
-            "p05_score": 14.83709505620079,
-            "p95_score": 80.26100998203202
+            "participant_count": 705,
+            "median_score": 44.656473083036914,
+            "p05_score": 14.709615137565311,
+            "p95_score": 79.65051663455702
           },
           "15x15": {
             "status": "ready",
@@ -80,10 +80,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 37.74022085815925,
-            "p05_score": 10.430128280970939,
-            "p95_score": 73.46373429943931
+            "participant_count": 705,
+            "median_score": 37.52920740714885,
+            "p05_score": 10.428712142447512,
+            "p95_score": 73.1381755084456
           },
           "18x18": {
             "status": "ready",
@@ -94,10 +94,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.31972290275433,
-            "p05_score": 12.359640347534327,
-            "p95_score": 80.51460599824654
+            "participant_count": 705,
+            "median_score": 44.02234162844949,
+            "p05_score": 12.344070755526108,
+            "p95_score": 80.08373856151069
           },
           "4x4|6x6": {
             "status": "ready",
@@ -113,10 +113,10 @@
               "maze_06x06_opposite_04",
               "maze_06x06_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 62.90874769373437,
-            "p05_score": 32.998382043350404,
-            "p95_score": 89.60707023710425
+            "participant_count": 705,
+            "median_score": 62.68795995370706,
+            "p05_score": 32.88319112344441,
+            "p95_score": 89.25642591107494
           },
           "4x4|9x9": {
             "status": "ready",
@@ -132,10 +132,10 @@
               "maze_09x09_opposite_04",
               "maze_09x09_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 57.27922192865566,
-            "p05_score": 27.9249289612097,
-            "p95_score": 85.80184675781454
+            "participant_count": 705,
+            "median_score": 56.9853270329874,
+            "p05_score": 27.862316979651688,
+            "p95_score": 85.2702983903151
           },
           "4x4|12x12": {
             "status": "ready",
@@ -151,10 +151,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 54.53712055217177,
-            "p05_score": 26.120009829872014,
-            "p95_score": 82.5549585600766
+            "participant_count": 705,
+            "median_score": 54.23666890198202,
+            "p05_score": 26.041666594499755,
+            "p95_score": 82.05145484213662
           },
           "4x4|15x15": {
             "status": "ready",
@@ -170,10 +170,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.873116880702995,
-            "p05_score": 23.559498243642686,
-            "p95_score": 79.39879678536725
+            "participant_count": 705,
+            "median_score": 50.74028924793041,
+            "p05_score": 23.55582775173367,
+            "p95_score": 79.06225829170523
           },
           "4x4|18x18": {
             "status": "ready",
@@ -189,10 +189,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.94121883265669,
-            "p05_score": 24.9095444969449,
-            "p95_score": 82.96062539369498
+            "participant_count": 705,
+            "median_score": 53.72167689651671,
+            "p05_score": 24.88821594579759,
+            "p95_score": 82.57505428648138
           },
           "6x6|9x9": {
             "status": "ready",
@@ -208,10 +208,10 @@
               "maze_09x09_opposite_04",
               "maze_09x09_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 56.68848742647277,
-            "p05_score": 27.736859093641577,
-            "p95_score": 84.99247493195804
+            "participant_count": 705,
+            "median_score": 56.289064693688076,
+            "p05_score": 27.519443704736883,
+            "p95_score": 84.48064302269349
           },
           "6x6|12x12": {
             "status": "ready",
@@ -227,10 +227,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.761026993626444,
-            "p05_score": 26.04490666886556,
-            "p95_score": 82.0272497597534
+            "participant_count": 705,
+            "median_score": 53.364782492532186,
+            "p05_score": 25.856154185125177,
+            "p95_score": 81.49721682353687
           },
           "6x6|15x15": {
             "status": "ready",
@@ -246,10 +246,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.1166931897382,
-            "p05_score": 23.3639103089917,
-            "p95_score": 78.58587025112345
+            "participant_count": 705,
+            "median_score": 49.877484343482045,
+            "p05_score": 23.296121099840448,
+            "p95_score": 78.29147521143213
           },
           "6x6|18x18": {
             "status": "ready",
@@ -265,10 +265,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.22509898375802,
-            "p05_score": 24.850931873438444,
-            "p95_score": 82.97401345486331
+            "participant_count": 705,
+            "median_score": 52.881567996563696,
+            "p05_score": 24.755027363000213,
+            "p95_score": 82.50963126539152
           },
           "9x9|12x12": {
             "status": "ready",
@@ -284,10 +284,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.19088681253331,
-            "p05_score": 20.989505739529914,
-            "p95_score": 78.1529290108832
+            "participant_count": 705,
+            "median_score": 47.72808760473896,
+            "p05_score": 20.82400622059638,
+            "p95_score": 77.51181793017874
           },
           "9x9|15x15": {
             "status": "ready",
@@ -303,10 +303,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.545933940334486,
-            "p05_score": 18.311899372901845,
-            "p95_score": 74.75565257481816
+            "participant_count": 705,
+            "median_score": 44.205940015136015,
+            "p05_score": 18.233450890639347,
+            "p95_score": 74.27794746846313
           },
           "9x9|18x18": {
             "status": "ready",
@@ -322,10 +322,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 47.65185779336866,
-            "p05_score": 19.685900239849833,
-            "p95_score": 78.93581794749107
+            "participant_count": 705,
+            "median_score": 47.2469070777368,
+            "p05_score": 19.639437379530168,
+            "p95_score": 78.36397567294335
           },
           "12x12|15x15": {
             "status": "ready",
@@ -341,10 +341,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 41.6551840884613,
-            "p05_score": 16.692310123171755,
-            "p95_score": 71.85039795802625
+            "participant_count": 705,
+            "median_score": 41.33944979658508,
+            "p05_score": 16.61848570665556,
+            "p95_score": 71.33143516599452
           },
           "12x12|18x18": {
             "status": "ready",
@@ -360,10 +360,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.73689143351296,
-            "p05_score": 18.13603939770225,
-            "p95_score": 76.28051518253469
+            "participant_count": 705,
+            "median_score": 44.344205670540106,
+            "p05_score": 18.03774209293624,
+            "p95_score": 75.65969295070163
           },
           "15x15|18x18": {
             "status": "ready",
@@ -379,10 +379,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 41.07870832232532,
-            "p05_score": 15.512711065888167,
-            "p95_score": 72.81233814477095
+            "participant_count": 705,
+            "median_score": 40.81538424258735,
+            "p05_score": 15.506418139496152,
+            "p95_score": 72.39892275932033
           },
           "4x4|6x6|9x9": {
             "status": "ready",
@@ -403,10 +403,10 @@
               "maze_09x09_opposite_04",
               "maze_09x09_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 58.902486982946684,
-            "p05_score": 31.46645839062851,
-            "p95_score": 85.26637608019674
+            "participant_count": 705,
+            "median_score": 58.59432343301617,
+            "p05_score": 31.284094754000108,
+            "p95_score": 84.7433702614751
           },
           "4x4|6x6|12x12": {
             "status": "ready",
@@ -427,10 +427,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 56.97557327446472,
-            "p05_score": 30.21973608327445,
-            "p95_score": 83.12382427650223
+            "participant_count": 705,
+            "median_score": 56.67081845782491,
+            "p05_score": 30.067476012763795,
+            "p95_score": 82.61204791143949
           },
           "4x4|6x6|15x15": {
             "status": "ready",
@@ -451,10 +451,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 54.54776175604004,
-            "p05_score": 28.436076499915064,
-            "p95_score": 80.9773630587573
+            "participant_count": 705,
+            "median_score": 54.34179565352853,
+            "p05_score": 28.365025401969394,
+            "p95_score": 80.62088304782542
           },
           "4x4|6x6|18x18": {
             "status": "ready",
@@ -475,10 +475,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 56.5958855863526,
-            "p05_score": 29.429221362395406,
-            "p95_score": 83.57093607061607
+            "participant_count": 705,
+            "median_score": 56.34002046093817,
+            "p05_score": 29.351498727509284,
+            "p95_score": 83.20094676286253
           },
           "4x4|9x9|12x12": {
             "status": "ready",
@@ -499,10 +499,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.22823422627132,
-            "p05_score": 26.84788166448355,
-            "p95_score": 80.43913773758783
+            "participant_count": 705,
+            "median_score": 52.89854236332296,
+            "p05_score": 26.723667883706756,
+            "p95_score": 79.8882606203369
           },
           "4x4|9x9|15x15": {
             "status": "ready",
@@ -523,10 +523,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.83907818322043,
-            "p05_score": 25.024562110642606,
-            "p95_score": 78.49838902852285
+            "participant_count": 705,
+            "median_score": 50.58573162577028,
+            "p05_score": 24.996048815706477,
+            "p95_score": 78.02193809182954
           },
           "4x4|9x9|18x18": {
             "status": "ready",
@@ -547,10 +547,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 52.88593280356617,
-            "p05_score": 25.957230465620547,
-            "p95_score": 80.99852225524097
+            "participant_count": 705,
+            "median_score": 52.58320320854275,
+            "p05_score": 25.9000966958698,
+            "p95_score": 80.4536139168923
           },
           "4x4|12x12|15x15": {
             "status": "ready",
@@ -571,10 +571,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.92090722091305,
-            "p05_score": 23.831818315204462,
-            "p95_score": 76.21421585511848
+            "participant_count": 705,
+            "median_score": 48.67213306786685,
+            "p05_score": 23.777959541847437,
+            "p95_score": 75.74403052928263
           },
           "4x4|12x12|18x18": {
             "status": "ready",
@@ -595,10 +595,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.020603337782745,
-            "p05_score": 24.834524352715068,
-            "p95_score": 79.47335302898132
+            "participant_count": 705,
+            "median_score": 50.70880268765521,
+            "p05_score": 24.75244269645025,
+            "p95_score": 78.9105177675646
           },
           "4x4|15x15|18x18": {
             "status": "ready",
@@ -619,10 +619,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.59572797570679,
-            "p05_score": 23.01592145010147,
-            "p95_score": 76.70024395420047
+            "participant_count": 705,
+            "median_score": 48.368726225393566,
+            "p05_score": 23.023440998036424,
+            "p95_score": 76.28699618924223
           },
           "6x6|9x9|12x12": {
             "status": "ready",
@@ -643,10 +643,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 52.81177400923663,
-            "p05_score": 26.707339278454707,
-            "p95_score": 79.93661296537462
+            "participant_count": 705,
+            "median_score": 52.41347626294784,
+            "p05_score": 26.506505257671247,
+            "p95_score": 79.41084070558455
           },
           "6x6|9x9|15x15": {
             "status": "ready",
@@ -667,10 +667,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.38040937736903,
-            "p05_score": 24.89476493131971,
-            "p95_score": 77.8904219741385
+            "participant_count": 705,
+            "median_score": 50.052036822356214,
+            "p05_score": 24.754231494985998,
+            "p95_score": 77.38270373302403
           },
           "6x6|9x9|18x18": {
             "status": "ready",
@@ -691,10 +691,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 52.44349969692407,
-            "p05_score": 25.892287368938383,
-            "p95_score": 80.70123762347103
+            "participant_count": 705,
+            "median_score": 52.0588138624629,
+            "p05_score": 25.788082492484474,
+            "p95_score": 80.1436051687058
           },
           "6x6|12x12|15x15": {
             "status": "ready",
@@ -715,10 +715,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.481894009766926,
-            "p05_score": 23.73035416964997,
-            "p95_score": 76.03598754998045
+            "participant_count": 705,
+            "median_score": 48.16876820426485,
+            "p05_score": 23.619101229769964,
+            "p95_score": 75.56445664164114
           },
           "6x6|12x12|18x18": {
             "status": "ready",
@@ -739,10 +739,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.478917822425025,
-            "p05_score": 24.72070554546292,
-            "p95_score": 79.01862068837114
+            "participant_count": 705,
+            "median_score": 50.09169537084558,
+            "p05_score": 24.602456849214274,
+            "p95_score": 78.47582639456998
           },
           "6x6|15x15|18x18": {
             "status": "ready",
@@ -763,10 +763,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.07745859015593,
-            "p05_score": 22.93523882454858,
-            "p95_score": 77.03214134475596
+            "participant_count": 705,
+            "median_score": 47.80178505933747,
+            "p05_score": 22.885917840413217,
+            "p95_score": 76.6087891785463
           },
           "9x9|12x12|15x15": {
             "status": "ready",
@@ -787,10 +787,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.7529672446746,
-            "p05_score": 20.329731984130525,
-            "p95_score": 73.32467438410144
+            "participant_count": 705,
+            "median_score": 44.358791884340356,
+            "p05_score": 20.183539147112736,
+            "p95_score": 72.78246465569013
           },
           "9x9|12x12|18x18": {
             "status": "ready",
@@ -811,10 +811,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 46.81565178537692,
-            "p05_score": 21.37052363325202,
-            "p95_score": 76.01877591677533
+            "participant_count": 705,
+            "median_score": 46.404651342979605,
+            "p05_score": 21.221871816938926,
+            "p95_score": 75.45643181645266
           },
           "9x9|15x15|18x18": {
             "status": "ready",
@@ -835,10 +835,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.401627296750384,
-            "p05_score": 19.49710448975084,
-            "p95_score": 74.56005013383482
+            "participant_count": 705,
+            "median_score": 44.05513558659912,
+            "p05_score": 19.440653002720733,
+            "p95_score": 73.9824852933369
           },
           "12x12|15x15|18x18": {
             "status": "ready",
@@ -859,10 +859,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 42.44428338361194,
-            "p05_score": 18.404693470897357,
-            "p95_score": 72.06723630532836
+            "participant_count": 705,
+            "median_score": 42.12164874693799,
+            "p05_score": 18.323394987725127,
+            "p95_score": 71.57436812236662
           },
           "4x4|6x6|9x9|12x12": {
             "status": "ready",
@@ -888,10 +888,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 55.47712982063633,
-            "p05_score": 29.765978683109736,
-            "p95_score": 81.54410407301148
+            "participant_count": 705,
+            "median_score": 55.140261489835765,
+            "p05_score": 29.60337994130431,
+            "p95_score": 81.02870085975945
           },
           "4x4|6x6|9x9|15x15": {
             "status": "ready",
@@ -917,10 +917,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.64219278286095,
-            "p05_score": 28.4089782970168,
-            "p95_score": 79.82722762702343
+            "participant_count": 705,
+            "median_score": 53.36125857144226,
+            "p05_score": 28.310260585674556,
+            "p95_score": 79.38713399433301
           },
           "4x4|6x6|9x9|18x18": {
             "status": "ready",
@@ -946,10 +946,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 55.16548427959482,
-            "p05_score": 29.160955212780188,
-            "p95_score": 81.81511034043004
+            "participant_count": 705,
+            "median_score": 54.84609511653293,
+            "p05_score": 29.074775715134127,
+            "p95_score": 81.2731643216377
           },
           "4x4|6x6|12x12|15x15": {
             "status": "ready",
@@ -975,10 +975,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 52.17092688807709,
-            "p05_score": 27.493285602521787,
-            "p95_score": 78.14412566835075
+            "participant_count": 705,
+            "median_score": 51.91664556716871,
+            "p05_score": 27.39094958864809,
+            "p95_score": 77.72452920502687
           },
           "4x4|6x6|12x12|18x18": {
             "status": "ready",
@@ -1004,10 +1004,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.74538385671018,
-            "p05_score": 28.243307795894193,
-            "p95_score": 80.65638708724023
+            "participant_count": 705,
+            "median_score": 53.42577179127701,
+            "p05_score": 28.14199289137027,
+            "p95_score": 80.1306574147075
           },
           "4x4|6x6|15x15|18x18": {
             "status": "ready",
@@ -1033,10 +1033,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.94706902390702,
-            "p05_score": 26.889201378693937,
-            "p95_score": 78.7590955902547
+            "participant_count": 705,
+            "median_score": 51.68968116567754,
+            "p05_score": 26.867822950973654,
+            "p95_score": 78.32354577980391
           },
           "4x4|9x9|12x12|15x15": {
             "status": "ready",
@@ -1062,10 +1062,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 49.430191459565904,
-            "p05_score": 24.93261714196126,
-            "p95_score": 76.24247392792492
+            "participant_count": 705,
+            "median_score": 49.13514596210806,
+            "p05_score": 24.848510948771615,
+            "p95_score": 75.7385561764619
           },
           "4x4|9x9|12x12|18x18": {
             "status": "ready",
@@ -1091,10 +1091,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.950478920125924,
-            "p05_score": 25.731743013474464,
-            "p95_score": 78.63763477321106
+            "participant_count": 705,
+            "median_score": 50.61170543785461,
+            "p05_score": 25.60355380895098,
+            "p95_score": 78.0749117363391
           },
           "4x4|9x9|15x15|18x18": {
             "status": "ready",
@@ -1120,10 +1120,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 49.128997341684226,
-            "p05_score": 24.285838481686575,
-            "p95_score": 76.90284498948635
+            "participant_count": 705,
+            "median_score": 48.85264104598454,
+            "p05_score": 24.278477707302454,
+            "p95_score": 76.46101688547573
           },
           "4x4|12x12|15x15|18x18": {
             "status": "ready",
@@ -1149,10 +1149,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 47.72893696723184,
-            "p05_score": 23.429318317140574,
-            "p95_score": 75.63565789442576
+            "participant_count": 705,
+            "median_score": 47.44532170687013,
+            "p05_score": 23.380311508585553,
+            "p95_score": 75.11045744922862
           },
           "6x6|9x9|12x12|15x15": {
             "status": "ready",
@@ -1178,10 +1178,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 49.07456945820232,
-            "p05_score": 24.818590208808715,
-            "p95_score": 75.99479839315129
+            "participant_count": 705,
+            "median_score": 48.71958065308554,
+            "p05_score": 24.666527939959238,
+            "p95_score": 75.44246271093186
           },
           "6x6|9x9|12x12|18x18": {
             "status": "ready",
@@ -1207,10 +1207,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.62477684721573,
-            "p05_score": 25.6103640394444,
-            "p95_score": 77.96408411198686
+            "participant_count": 705,
+            "median_score": 50.21338602328765,
+            "p05_score": 25.470150579570333,
+            "p95_score": 77.49918154939331
           },
           "6x6|9x9|15x15|18x18": {
             "status": "ready",
@@ -1236,10 +1236,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.82170113022361,
-            "p05_score": 24.2288321412045,
-            "p95_score": 76.85102849681996
+            "participant_count": 705,
+            "median_score": 48.47693253101275,
+            "p05_score": 24.143852995577802,
+            "p95_score": 76.33202656015283
           },
           "6x6|12x12|15x15|18x18": {
             "status": "ready",
@@ -1265,10 +1265,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 47.33113906097723,
-            "p05_score": 23.341167218358226,
-            "p95_score": 75.04406923485563
+            "participant_count": 705,
+            "median_score": 47.00219785590211,
+            "p05_score": 23.25962563243707,
+            "p95_score": 74.56889371221834
           },
           "9x9|12x12|15x15|18x18": {
             "status": "ready",
@@ -1294,10 +1294,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.605553729964164,
-            "p05_score": 20.817576263568853,
-            "p95_score": 73.33245041240185
+            "participant_count": 705,
+            "median_score": 44.22930007054445,
+            "p05_score": 20.691743147032536,
+            "p95_score": 72.7770586041269
           },
           "4x4|6x6|9x9|12x12|15x15": {
             "status": "ready",
@@ -1328,10 +1328,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.93325760944533,
-            "p05_score": 27.67613611425196,
-            "p95_score": 77.82647341967707
+            "participant_count": 705,
+            "median_score": 51.64908635535553,
+            "p05_score": 27.54759257673176,
+            "p95_score": 77.34615267845368
           },
           "4x4|6x6|9x9|12x12|18x18": {
             "status": "ready",
@@ -1362,10 +1362,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 53.163576494830025,
-            "p05_score": 28.292140633731393,
-            "p95_score": 79.75259612838967
+            "participant_count": 705,
+            "median_score": 52.82315531552394,
+            "p05_score": 28.157645392788737,
+            "p95_score": 79.19682229906776
           },
           "4x4|6x6|9x9|15x15|18x18": {
             "status": "ready",
@@ -1396,10 +1396,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.72193600078472,
-            "p05_score": 27.178364594425574,
-            "p95_score": 78.52849688071295
+            "participant_count": 705,
+            "median_score": 51.42349664398123,
+            "p05_score": 27.125042239894988,
+            "p95_score": 78.0498057401424
           },
           "4x4|6x6|12x12|15x15|18x18": {
             "status": "ready",
@@ -1430,10 +1430,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.5724951971509,
-            "p05_score": 26.45553795055184,
-            "p95_score": 77.35737723757126
+            "participant_count": 705,
+            "median_score": 50.28965339968152,
+            "p05_score": 26.386917941224638,
+            "p95_score": 76.84198501517676
           },
           "4x4|9x9|12x12|15x15|18x18": {
             "status": "ready",
@@ -1464,10 +1464,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.350652541929975,
-            "p05_score": 24.429579355455807,
-            "p95_score": 75.81922637936019
+            "participant_count": 705,
+            "median_score": 48.02856074121506,
+            "p05_score": 24.350936225688386,
+            "p95_score": 75.27644166674341
           },
           "6x6|9x9|12x12|15x15|18x18": {
             "status": "ready",
@@ -1498,10 +1498,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 48.06813452598461,
-            "p05_score": 24.33741975772152,
-            "p95_score": 75.44291532370802
+            "participant_count": 705,
+            "median_score": 47.718791279272644,
+            "p05_score": 24.214427172909026,
+            "p95_score": 74.87138851804096
           },
           "4x4|6x6|9x9|12x12|15x15|18x18": {
             "status": "ready",
@@ -1537,10 +1537,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 50.63267063270321,
-            "p05_score": 26.78377466559272,
-            "p95_score": 77.19358612298478
+            "participant_count": 705,
+            "median_score": 50.30508917078857,
+            "p05_score": 26.691907292434795,
+            "p95_score": 76.67519177904305
           }
         },
         "by_size": {
@@ -1553,10 +1553,10 @@
               "maze_04x04_opposite_04",
               "maze_04x04_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 63.94369576577211,
-            "p05_score": 27.89558116658789,
-            "p95_score": 94.61646720960873
+            "participant_count": 705,
+            "median_score": 63.783648558073416,
+            "p05_score": 27.836361494175833,
+            "p95_score": 94.34632495541241
           },
           "6x6": {
             "status": "ready",
@@ -1567,10 +1567,10 @@
               "maze_06x06_opposite_04",
               "maze_06x06_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 62.55540364974996,
-            "p05_score": 27.7121721573398,
-            "p95_score": 92.56156500802864
+            "participant_count": 705,
+            "median_score": 62.224097268451615,
+            "p05_score": 27.49646253321496,
+            "p95_score": 92.20115816813065
           },
           "9x9": {
             "status": "ready",
@@ -1581,10 +1581,10 @@
               "maze_09x09_opposite_04",
               "maze_09x09_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 51.0240724882436,
-            "p05_score": 17.674177661372514,
-            "p95_score": 85.74564041544727
+            "participant_count": 705,
+            "median_score": 50.53489382170213,
+            "p05_score": 17.53988639667413,
+            "p95_score": 85.14107106961465
           },
           "12x12": {
             "status": "ready",
@@ -1595,10 +1595,10 @@
               "maze_12x12_opposite_04",
               "maze_12x12_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 45.15551691121051,
-            "p05_score": 14.83709505620079,
-            "p95_score": 80.26100998203202
+            "participant_count": 705,
+            "median_score": 44.656473083036914,
+            "p05_score": 14.709615137565311,
+            "p95_score": 79.65051663455702
           },
           "15x15": {
             "status": "ready",
@@ -1609,10 +1609,10 @@
               "maze_15x15_opposite_04",
               "maze_15x15_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 37.74022085815925,
-            "p05_score": 10.430128280970939,
-            "p95_score": 73.46373429943931
+            "participant_count": 705,
+            "median_score": 37.52920740714885,
+            "p05_score": 10.428712142447512,
+            "p95_score": 73.1381755084456
           },
           "18x18": {
             "status": "ready",
@@ -1623,10 +1623,10 @@
               "maze_18x18_opposite_04",
               "maze_18x18_same_05"
             ],
-            "participant_count": 680,
-            "median_score": 44.31972290275433,
-            "p05_score": 12.359640347534327,
-            "p95_score": 80.51460599824654
+            "participant_count": 705,
+            "median_score": 44.02234162844949,
+            "p05_score": 12.344070755526108,
+            "p95_score": 80.08373856151069
           }
         },
         "by_size_relation": {
@@ -1637,9 +1637,9 @@
                 "maze_04x04_adjacent_01",
                 "maze_04x04_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 66.05628001251115,
-              "p05_score": 12.66911731025365,
+              "participant_count": 705,
+              "median_score": 65.9992405398,
+              "p05_score": 12.600417505832118,
               "p95_score": 100.0
             },
             "opposite": {
@@ -1648,9 +1648,9 @@
                 "maze_04x04_opposite_03",
                 "maze_04x04_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 63.125795285154105,
-              "p05_score": 12.93465374814933,
+              "participant_count": 705,
+              "median_score": 63.10153618263069,
+              "p05_score": 13.138594248413451,
               "p95_score": 100.0
             },
             "same": {
@@ -1658,9 +1658,9 @@
               "maze_ids": [
                 "maze_04x04_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 66.14760241892152,
-              "p05_score": 12.495375356128765,
+              "participant_count": 705,
+              "median_score": 65.33200846014364,
+              "p05_score": 12.498733350743802,
               "p95_score": 100.0
             }
           },
@@ -1671,9 +1671,9 @@
                 "maze_06x06_adjacent_01",
                 "maze_06x06_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 62.25249798687845,
-              "p05_score": 11.807687102451286,
+              "participant_count": 705,
+              "median_score": 61.851343181580376,
+              "p05_score": 11.441753160448215,
               "p95_score": 100.0
             },
             "opposite": {
@@ -1682,9 +1682,9 @@
                 "maze_06x06_opposite_03",
                 "maze_06x06_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 62.480907549353944,
-              "p05_score": 12.446463941058816,
+              "participant_count": 705,
+              "median_score": 62.325621548954835,
+              "p05_score": 12.091055985944203,
               "p95_score": 100.0
             },
             "same": {
@@ -1692,9 +1692,9 @@
               "maze_ids": [
                 "maze_06x06_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 63.59115696752564,
-              "p05_score": 15.967566248650028,
+              "participant_count": 705,
+              "median_score": 63.2927388144615,
+              "p05_score": 15.974178273549468,
               "p95_score": 100.0
             }
           },
@@ -1705,10 +1705,10 @@
                 "maze_09x09_adjacent_01",
                 "maze_09x09_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 47.620058752245775,
-              "p05_score": 6.119592223668422,
-              "p95_score": 94.4238348805963
+              "participant_count": 705,
+              "median_score": 47.20049378262664,
+              "p05_score": 6.243560259928481,
+              "p95_score": 93.91414600196202
             },
             "opposite": {
               "status": "ready",
@@ -1716,19 +1716,19 @@
                 "maze_09x09_opposite_03",
                 "maze_09x09_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 50.35412807190533,
-              "p05_score": 7.086179297502824,
-              "p95_score": 99.99235802814358
+              "participant_count": 705,
+              "median_score": 50.15193433884819,
+              "p05_score": 7.049551252704587,
+              "p95_score": 99.98727975976142
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_09x09_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 66.5784617800394,
-              "p05_score": 0.043601361881371245,
+              "participant_count": 705,
+              "median_score": 64.41071396772091,
+              "p05_score": 0.007388245815252483,
               "p95_score": 100.0
             }
           },
@@ -1739,10 +1739,10 @@
                 "maze_12x12_adjacent_01",
                 "maze_12x12_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 35.170874700413556,
-              "p05_score": 2.5449513649065345,
-              "p95_score": 85.0432609198804
+              "participant_count": 705,
+              "median_score": 34.995196883789475,
+              "p05_score": 2.5989870028167044,
+              "p95_score": 84.53985986190428
             },
             "opposite": {
               "status": "ready",
@@ -1750,9 +1750,9 @@
                 "maze_12x12_opposite_03",
                 "maze_12x12_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 59.73023053815909,
-              "p05_score": 14.22726682660443,
+              "participant_count": 705,
+              "median_score": 59.245740953986484,
+              "p05_score": 14.281218305007886,
               "p95_score": 100.0
             },
             "same": {
@@ -1760,8 +1760,8 @@
               "maze_ids": [
                 "maze_12x12_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 26.01579769712953,
+              "participant_count": 705,
+              "median_score": 25.035957735912024,
               "p05_score": 0.0,
               "p95_score": 100.0
             }
@@ -1773,10 +1773,10 @@
                 "maze_15x15_adjacent_01",
                 "maze_15x15_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 34.772047885822516,
-              "p05_score": 2.9580178685901704,
-              "p95_score": 82.4243495212007
+              "participant_count": 705,
+              "median_score": 34.595740651062734,
+              "p05_score": 2.9810029490237273,
+              "p95_score": 81.9906048446763
             },
             "opposite": {
               "status": "ready",
@@ -1784,18 +1784,18 @@
                 "maze_15x15_opposite_03",
                 "maze_15x15_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 36.074772906571184,
-              "p05_score": 4.842927137001583,
-              "p95_score": 83.60278047100432
+              "participant_count": 705,
+              "median_score": 35.81728438441419,
+              "p05_score": 4.851476316539012,
+              "p95_score": 83.30059384363743
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_15x15_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 30.701765128900597,
+              "participant_count": 705,
+              "median_score": 30.445853843126233,
               "p05_score": 0.0,
               "p95_score": 100.0
             }
@@ -1807,10 +1807,10 @@
                 "maze_18x18_adjacent_01",
                 "maze_18x18_adjacent_02"
               ],
-              "participant_count": 680,
-              "median_score": 50.780139445147974,
-              "p05_score": 4.4397765113844745,
-              "p95_score": 100.0
+              "participant_count": 705,
+              "median_score": 50.618356320420794,
+              "p05_score": 4.569558884372071,
+              "p95_score": 99.99977272727274
             },
             "opposite": {
               "status": "ready",
@@ -1818,19 +1818,19 @@
                 "maze_18x18_opposite_03",
                 "maze_18x18_opposite_04"
               ],
-              "participant_count": 680,
-              "median_score": 38.284605790796974,
-              "p05_score": 2.7829699718919527,
-              "p95_score": 85.85111328648156
+              "participant_count": 705,
+              "median_score": 37.866041180468144,
+              "p05_score": 2.6047252945181585,
+              "p95_score": 85.35279710340883
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_18x18_same_05"
               ],
-              "participant_count": 680,
-              "median_score": 35.58081776051037,
-              "p05_score": 0.01890767791773111,
+              "participant_count": 705,
+              "median_score": 35.29194640466679,
+              "p05_score": 0.014331693865265257,
               "p95_score": 100.0
             }
           }
@@ -1851,8 +1851,8 @@
           "maze_id": "maze_04x04_adjacent_02",
           "width": 4,
           "height": 4,
-          "attempt_count": 141,
-          "mean_score": 46.097306653157716,
+          "attempt_count": 144,
+          "mean_score": 46.062872023809526,
           "median_score": 33.33333333333333,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1861,8 +1861,8 @@
           "maze_id": "maze_04x04_opposite_03",
           "width": 4,
           "height": 4,
-          "attempt_count": 134,
-          "mean_score": 41.5837479270315,
+          "attempt_count": 137,
+          "mean_score": 41.64639091646391,
           "median_score": 33.33333333333333,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1871,8 +1871,8 @@
           "maze_id": "maze_04x04_opposite_04",
           "width": 4,
           "height": 4,
-          "attempt_count": 139,
-          "mean_score": 45.45402098141206,
+          "attempt_count": 143,
+          "mean_score": 45.49376864626766,
           "median_score": 37.5,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1881,8 +1881,8 @@
           "maze_id": "maze_04x04_same_05",
           "width": 4,
           "height": 4,
-          "attempt_count": 127,
-          "mean_score": 44.722578659149086,
+          "attempt_count": 132,
+          "mean_score": 43.99445067963586,
           "median_score": 37.5,
           "p05_score": 12.5,
           "p95_score": 100.0
@@ -1891,8 +1891,8 @@
           "maze_id": "maze_06x06_adjacent_01",
           "width": 6,
           "height": 6,
-          "attempt_count": 110,
-          "mean_score": 31.48731889710911,
+          "attempt_count": 114,
+          "mean_score": 31.498928122409904,
           "median_score": 16.424242424242426,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1901,9 +1901,9 @@
           "maze_id": "maze_06x06_adjacent_02",
           "width": 6,
           "height": 6,
-          "attempt_count": 114,
-          "mean_score": 56.06578947368421,
-          "median_score": 53.0,
+          "attempt_count": 117,
+          "mean_score": 54.84188034188034,
+          "median_score": 50.0,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -1911,8 +1911,8 @@
           "maze_id": "maze_06x06_opposite_03",
           "width": 6,
           "height": 6,
-          "attempt_count": 106,
-          "mean_score": 46.44494002246487,
+          "attempt_count": 109,
+          "mean_score": 46.28878616484452,
           "median_score": 37.1900826446281,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1921,9 +1921,9 @@
           "maze_id": "maze_06x06_opposite_04",
           "width": 6,
           "height": 6,
-          "attempt_count": 113,
-          "mean_score": 39.803814105772275,
-          "median_score": 25.0,
+          "attempt_count": 114,
+          "mean_score": 39.60085667209591,
+          "median_score": 24.74489795918367,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -1931,8 +1931,8 @@
           "maze_id": "maze_06x06_same_05",
           "width": 6,
           "height": 6,
-          "attempt_count": 117,
-          "mean_score": 42.94907649669554,
+          "attempt_count": 119,
+          "mean_score": 42.81676480115856,
           "median_score": 37.5,
           "p05_score": 16.0,
           "p95_score": 100.0
@@ -1941,8 +1941,8 @@
           "maze_id": "maze_09x09_adjacent_01",
           "width": 9,
           "height": 9,
-          "attempt_count": 109,
-          "mean_score": 31.16322944449794,
+          "attempt_count": 113,
+          "mean_score": 30.789477383730254,
           "median_score": 17.011834319526628,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1951,8 +1951,8 @@
           "maze_id": "maze_09x09_adjacent_02",
           "width": 9,
           "height": 9,
-          "attempt_count": 82,
-          "mean_score": 36.515732080861135,
+          "attempt_count": 83,
+          "mean_score": 36.196265429284495,
           "median_score": 20.0,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1961,8 +1961,8 @@
           "maze_id": "maze_09x09_opposite_03",
           "width": 9,
           "height": 9,
-          "attempt_count": 85,
-          "mean_score": 47.814770723104054,
+          "attempt_count": 86,
+          "mean_score": 47.40951714449777,
           "median_score": 28.57142857142857,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1971,9 +1971,9 @@
           "maze_id": "maze_09x09_opposite_04",
           "width": 9,
           "height": 9,
-          "attempt_count": 80,
-          "mean_score": 28.76387999973165,
-          "median_score": 16.666666666666664,
+          "attempt_count": 82,
+          "mean_score": 28.17207804851868,
+          "median_score": 15.083333333333332,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -1981,8 +1981,8 @@
           "maze_id": "maze_09x09_same_05",
           "width": 9,
           "height": 9,
-          "attempt_count": 88,
-          "mean_score": 43.30100149256243,
+          "attempt_count": 91,
+          "mean_score": 42.134088873804366,
           "median_score": 26.666666666666668,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -1991,11 +1991,11 @@
           "maze_id": "maze_12x12_adjacent_01",
           "width": 12,
           "height": 12,
-          "attempt_count": 82,
-          "mean_score": 25.528786727424432,
-          "median_score": 7.4074074074074066,
+          "attempt_count": 84,
+          "mean_score": 25.430980554564343,
+          "median_score": 7.918063745327013,
           "p05_score": 0.0,
-          "p95_score": 99.82142857142858
+          "p95_score": 99.4642857142857
         },
         {
           "maze_id": "maze_12x12_adjacent_02",
@@ -2011,28 +2011,28 @@
           "maze_id": "maze_12x12_opposite_03",
           "width": 12,
           "height": 12,
-          "attempt_count": 76,
-          "mean_score": 46.244629307428355,
+          "attempt_count": 78,
+          "mean_score": 45.52040804313532,
           "median_score": 18.0,
-          "p05_score": 8.13888888888889,
+          "p05_score": 8.483333333333334,
           "p95_score": 100.0
         },
         {
           "maze_id": "maze_12x12_opposite_04",
           "width": 12,
           "height": 12,
-          "attempt_count": 84,
-          "mean_score": 40.83786751273775,
+          "attempt_count": 87,
+          "mean_score": 40.13949599015441,
           "median_score": 27.0,
-          "p05_score": 0.8333333333333353,
+          "p05_score": 1.6666666666666656,
           "p95_score": 100.0
         },
         {
           "maze_id": "maze_12x12_same_05",
           "width": 12,
           "height": 12,
-          "attempt_count": 89,
-          "mean_score": 22.954733354124293,
+          "attempt_count": 92,
+          "mean_score": 22.206209440402848,
           "median_score": 10.0,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -2091,9 +2091,9 @@
           "maze_id": "maze_18x18_adjacent_01",
           "width": 18,
           "height": 18,
-          "attempt_count": 53,
-          "mean_score": 50.28566323613494,
-          "median_score": 49.65277777777777,
+          "attempt_count": 54,
+          "mean_score": 49.745558361391694,
+          "median_score": 47.55366161616161,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -2121,11 +2121,11 @@
           "maze_id": "maze_18x18_opposite_04",
           "width": 18,
           "height": 18,
-          "attempt_count": 56,
-          "mean_score": 34.60302656152903,
+          "attempt_count": 57,
+          "mean_score": 33.99595592009869,
           "median_score": 16.0,
           "p05_score": 0.0,
-          "p95_score": 97.11538461538461
+          "p95_score": 96.9230769230769
         },
         {
           "maze_id": "maze_18x18_same_05",
@@ -2140,8 +2140,8 @@
       ]
     },
     "2": {
-      "participant_count": 388,
-      "attempt_count": 1255,
+      "participant_count": 397,
+      "attempt_count": 1268,
       "aggregates": {
         "size_combinations": {
           "15x15": {
@@ -2153,10 +2153,10 @@
               "maze_t2_15x15_opposite_04",
               "maze_t2_15x15_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 34.09772043331541,
-            "p05_score": 6.770238499729062,
-            "p95_score": 74.1853636709293
+            "participant_count": 397,
+            "median_score": 34.020185480187294,
+            "p05_score": 6.753184819190601,
+            "p95_score": 73.75454037930832
           },
           "18x18": {
             "status": "ready",
@@ -2167,10 +2167,10 @@
               "maze_t2_18x18_opposite_04",
               "maze_t2_18x18_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 24.657456963451853,
-            "p05_score": 3.7573173050688635,
-            "p95_score": 62.78896964617493
+            "participant_count": 397,
+            "median_score": 24.848962543557935,
+            "p05_score": 3.791863853141319,
+            "p95_score": 62.9770718121826
           },
           "21x21": {
             "status": "ready",
@@ -2181,10 +2181,10 @@
               "maze_t2_21x21_opposite_04",
               "maze_t2_21x21_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 23.98818377960218,
-            "p05_score": 2.86411232438375,
-            "p95_score": 60.83167059385991
+            "participant_count": 397,
+            "median_score": 23.651957137417007,
+            "p05_score": 2.7555887989676724,
+            "p95_score": 60.3337616827221
           },
           "24x24": {
             "status": "ready",
@@ -2195,10 +2195,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 23.62049314467509,
-            "p05_score": 3.4667894295606225,
-            "p95_score": 61.68366020219644
+            "participant_count": 397,
+            "median_score": 23.50273902594551,
+            "p05_score": 3.517684447852461,
+            "p95_score": 61.27698170341179
           },
           "15x15|18x18": {
             "status": "ready",
@@ -2214,10 +2214,10 @@
               "maze_t2_18x18_opposite_04",
               "maze_t2_18x18_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 29.68761990408051,
-            "p05_score": 8.776100035443568,
-            "p95_score": 64.8734371656792
+            "participant_count": 397,
+            "median_score": 29.7295290486203,
+            "p05_score": 8.802708455543604,
+            "p95_score": 64.73670869485241
           },
           "15x15|21x21": {
             "status": "ready",
@@ -2233,10 +2233,10 @@
               "maze_t2_21x21_opposite_04",
               "maze_t2_21x21_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 29.095184935104985,
-            "p05_score": 8.27315278090618,
-            "p95_score": 62.877075536964405
+            "participant_count": 397,
+            "median_score": 28.891684781644717,
+            "p05_score": 8.186640168241151,
+            "p95_score": 62.364445727248295
           },
           "15x15|24x24": {
             "status": "ready",
@@ -2252,10 +2252,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 29.147276151667214,
-            "p05_score": 8.544441493605843,
-            "p95_score": 64.91441860710749
+            "participant_count": 397,
+            "median_score": 29.062506338700317,
+            "p05_score": 8.544910752204485,
+            "p95_score": 64.33159935097508
           },
           "18x18|21x21": {
             "status": "ready",
@@ -2271,10 +2271,10 @@
               "maze_t2_21x21_opposite_04",
               "maze_t2_21x21_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 24.57270764789677,
-            "p05_score": 6.062946212206248,
-            "p95_score": 57.69415908645005
+            "participant_count": 397,
+            "median_score": 24.52218938588874,
+            "p05_score": 6.020877390142059,
+            "p95_score": 57.42741958809704
           },
           "18x18|24x24": {
             "status": "ready",
@@ -2290,10 +2290,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 24.333159171367946,
-            "p05_score": 6.466652156944194,
-            "p95_score": 58.825703008673564
+            "participant_count": 397,
+            "median_score": 24.383988268855482,
+            "p05_score": 6.519243655568934,
+            "p95_score": 58.60412929016353
           },
           "21x21|24x24": {
             "status": "ready",
@@ -2309,10 +2309,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 23.99261685082221,
-            "p05_score": 5.89175433141684,
-            "p95_score": 57.92884408821724
+            "participant_count": 397,
+            "median_score": 23.758471104559668,
+            "p05_score": 5.853615244239856,
+            "p95_score": 57.45990419393513
           },
           "15x15|18x18|21x21": {
             "status": "ready",
@@ -2333,10 +2333,10 @@
               "maze_t2_21x21_opposite_04",
               "maze_t2_21x21_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 27.82750833895593,
-            "p05_score": 9.182105084788676,
-            "p95_score": 60.09031244330937
+            "participant_count": 397,
+            "median_score": 27.76092454215995,
+            "p05_score": 9.165604079691054,
+            "p95_score": 59.82186460162434
           },
           "15x15|18x18|24x24": {
             "status": "ready",
@@ -2357,10 +2357,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 27.791891218742066,
-            "p05_score": 9.357186487731001,
-            "p95_score": 62.100788536862865
+            "participant_count": 397,
+            "median_score": 27.806137295660562,
+            "p05_score": 9.408532287114312,
+            "p95_score": 61.75784092087589
           },
           "15x15|21x21|24x24": {
             "status": "ready",
@@ -2381,10 +2381,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 27.424396056998297,
-            "p05_score": 8.993974214497339,
-            "p95_score": 61.47258263825181
+            "participant_count": 397,
+            "median_score": 27.26897406792583,
+            "p05_score": 8.940948034555213,
+            "p95_score": 60.95933035333304
           },
           "18x18|21x21|24x24": {
             "status": "ready",
@@ -2405,10 +2405,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 24.346046137522354,
-            "p05_score": 7.363434889434981,
-            "p95_score": 56.43131771568727
+            "participant_count": 397,
+            "median_score": 24.270396009777876,
+            "p05_score": 7.363040449481581,
+            "p95_score": 56.12729594990853
           },
           "15x15|18x18|21x21|24x24": {
             "status": "ready",
@@ -2434,10 +2434,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 26.834314625744113,
-            "p05_score": 9.423037488743828,
-            "p95_score": 59.78639723928294
+            "participant_count": 397,
+            "median_score": 26.771924543126538,
+            "p05_score": 9.429346628650238,
+            "p95_score": 59.39427275507615
           }
         },
         "by_size": {
@@ -2450,10 +2450,10 @@
               "maze_t2_15x15_opposite_04",
               "maze_t2_15x15_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 34.09772043331541,
-            "p05_score": 6.770238499729062,
-            "p95_score": 74.1853636709293
+            "participant_count": 397,
+            "median_score": 34.020185480187294,
+            "p05_score": 6.753184819190601,
+            "p95_score": 73.75454037930832
           },
           "18x18": {
             "status": "ready",
@@ -2464,10 +2464,10 @@
               "maze_t2_18x18_opposite_04",
               "maze_t2_18x18_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 24.657456963451853,
-            "p05_score": 3.7573173050688635,
-            "p95_score": 62.78896964617493
+            "participant_count": 397,
+            "median_score": 24.848962543557935,
+            "p05_score": 3.791863853141319,
+            "p95_score": 62.9770718121826
           },
           "21x21": {
             "status": "ready",
@@ -2478,10 +2478,10 @@
               "maze_t2_21x21_opposite_04",
               "maze_t2_21x21_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 23.98818377960218,
-            "p05_score": 2.86411232438375,
-            "p95_score": 60.83167059385991
+            "participant_count": 397,
+            "median_score": 23.651957137417007,
+            "p05_score": 2.7555887989676724,
+            "p95_score": 60.3337616827221
           },
           "24x24": {
             "status": "ready",
@@ -2492,10 +2492,10 @@
               "maze_t2_24x24_opposite_04",
               "maze_t2_24x24_same_05"
             ],
-            "participant_count": 388,
-            "median_score": 23.62049314467509,
-            "p05_score": 3.4667894295606225,
-            "p95_score": 61.68366020219644
+            "participant_count": 397,
+            "median_score": 23.50273902594551,
+            "p05_score": 3.517684447852461,
+            "p95_score": 61.27698170341179
           }
         },
         "by_size_relation": {
@@ -2506,10 +2506,10 @@
                 "maze_t2_15x15_adjacent_01",
                 "maze_t2_15x15_adjacent_02"
               ],
-              "participant_count": 388,
-              "median_score": 28.32347370448879,
-              "p05_score": 0.6323780055837661,
-              "p95_score": 87.52168672165446
+              "participant_count": 397,
+              "median_score": 28.42493623058452,
+              "p05_score": 0.6693393739633787,
+              "p95_score": 87.16815962612195
             },
             "opposite": {
               "status": "ready",
@@ -2517,18 +2517,18 @@
                 "maze_t2_15x15_opposite_03",
                 "maze_t2_15x15_opposite_04"
               ],
-              "participant_count": 388,
-              "median_score": 37.613954753653914,
-              "p05_score": 2.265804767594803,
-              "p95_score": 89.44673437270308
+              "participant_count": 397,
+              "median_score": 37.28169207104541,
+              "p05_score": 2.184002827061894,
+              "p95_score": 89.14261163663025
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_t2_15x15_same_05"
               ],
-              "participant_count": 388,
-              "median_score": 17.977474666918383,
+              "participant_count": 397,
+              "median_score": 17.59437752093375,
               "p05_score": 0.0,
               "p95_score": 100.0
             }
@@ -2540,10 +2540,10 @@
                 "maze_t2_18x18_adjacent_01",
                 "maze_t2_18x18_adjacent_02"
               ],
-              "participant_count": 388,
-              "median_score": 21.848402667648763,
-              "p05_score": 0.4263663224268346,
-              "p95_score": 70.97477063064832
+              "participant_count": 397,
+              "median_score": 21.89432422692095,
+              "p05_score": 0.4507832112481151,
+              "p95_score": 70.73093994329227
             },
             "opposite": {
               "status": "ready",
@@ -2551,20 +2551,20 @@
                 "maze_t2_18x18_opposite_03",
                 "maze_t2_18x18_opposite_04"
               ],
-              "participant_count": 388,
-              "median_score": 21.934512675838228,
-              "p05_score": 0.04786946065215947,
-              "p95_score": 80.87678142139463
+              "participant_count": 397,
+              "median_score": 22.341811541728948,
+              "p05_score": 0.05353581564985684,
+              "p95_score": 81.7692472450901
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_t2_18x18_same_05"
               ],
-              "participant_count": 388,
-              "median_score": 16.310777384326887,
+              "participant_count": 397,
+              "median_score": 16.208077658033268,
               "p05_score": 0.0,
-              "p95_score": 88.11253630444669
+              "p95_score": 87.99951629078963
             }
           },
           "21x21": {
@@ -2574,10 +2574,10 @@
                 "maze_t2_21x21_adjacent_01",
                 "maze_t2_21x21_adjacent_02"
               ],
-              "participant_count": 388,
-              "median_score": 18.430908600422068,
-              "p05_score": 0.009990105128154023,
-              "p95_score": 65.76459444299583
+              "participant_count": 397,
+              "median_score": 18.39614147814936,
+              "p05_score": 0.012159762740065135,
+              "p95_score": 65.47888377998052
             },
             "opposite": {
               "status": "ready",
@@ -2585,18 +2585,18 @@
                 "maze_t2_21x21_opposite_03",
                 "maze_t2_21x21_opposite_04"
               ],
-              "participant_count": 388,
-              "median_score": 19.858487105877032,
-              "p05_score": 0.028445096865027896,
-              "p95_score": 69.19481091192883
+              "participant_count": 397,
+              "median_score": 19.573167661191572,
+              "p05_score": 0.01793135594888974,
+              "p95_score": 68.71222117385962
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_t2_21x21_same_05"
               ],
-              "participant_count": 388,
-              "median_score": 20.65879155954799,
+              "participant_count": 397,
+              "median_score": 19.15556001616491,
               "p05_score": 0.0,
               "p95_score": 100.0
             }
@@ -2608,10 +2608,10 @@
                 "maze_t2_24x24_adjacent_01",
                 "maze_t2_24x24_adjacent_02"
               ],
-              "participant_count": 388,
-              "median_score": 23.759519535526902,
-              "p05_score": 0.16266000538993164,
-              "p95_score": 74.70312689461136
+              "participant_count": 397,
+              "median_score": 23.688339002047183,
+              "p05_score": 0.1765481460867664,
+              "p95_score": 74.33660715081409
             },
             "opposite": {
               "status": "ready",
@@ -2619,20 +2619,20 @@
                 "maze_t2_24x24_opposite_03",
                 "maze_t2_24x24_opposite_04"
               ],
-              "participant_count": 388,
-              "median_score": 19.043120573840913,
-              "p05_score": 0.004574374238200939,
-              "p95_score": 68.87339961733913
+              "participant_count": 397,
+              "median_score": 18.97658446433505,
+              "p05_score": 0.0030323341715084457,
+              "p95_score": 68.60939318220005
             },
             "same": {
               "status": "ready",
               "maze_ids": [
                 "maze_t2_24x24_same_05"
               ],
-              "participant_count": 388,
-              "median_score": 18.147489031117598,
+              "participant_count": 397,
+              "median_score": 18.04175295709129,
               "p05_score": 0.0,
-              "p95_score": 86.39748683815588
+              "p95_score": 86.09737663785079
             }
           }
         }
@@ -2652,9 +2652,9 @@
           "maze_id": "maze_t2_15x15_adjacent_02",
           "width": 15,
           "height": 15,
-          "attempt_count": 81,
-          "mean_score": 22.74874742039538,
-          "median_score": 7.535563244905806,
+          "attempt_count": 82,
+          "mean_score": 22.59576369127657,
+          "median_score": 7.849414275514127,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -2672,9 +2672,9 @@
           "maze_id": "maze_t2_15x15_opposite_04",
           "width": 15,
           "height": 15,
-          "attempt_count": 77,
-          "mean_score": 32.954709361753345,
-          "median_score": 14.524741901032396,
+          "attempt_count": 80,
+          "mean_score": 31.767927368530728,
+          "median_score": 12.164331734829924,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -2682,8 +2682,8 @@
           "maze_id": "maze_t2_15x15_same_05",
           "width": 15,
           "height": 15,
-          "attempt_count": 77,
-          "mean_score": 24.09082756975255,
+          "attempt_count": 78,
+          "mean_score": 23.781970806037773,
           "median_score": 7.2840790842872005,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -2702,18 +2702,18 @@
           "maze_id": "maze_t2_18x18_adjacent_02",
           "width": 18,
           "height": 18,
-          "attempt_count": 61,
-          "mean_score": 24.696637131093517,
-          "median_score": 7.836734693877551,
+          "attempt_count": 62,
+          "mean_score": 24.424312338656524,
+          "median_score": 7.824617346938775,
           "p05_score": 0.0,
-          "p95_score": 100.0
+          "p95_score": 99.84848484848483
         },
         {
           "maze_id": "maze_t2_18x18_opposite_03",
           "width": 18,
           "height": 18,
-          "attempt_count": 65,
-          "mean_score": 21.882787446209637,
+          "attempt_count": 66,
+          "mean_score": 23.06638157581252,
           "median_score": 5.363321799307958,
           "p05_score": 0.0,
           "p95_score": 100.0
@@ -2752,19 +2752,19 @@
           "maze_id": "maze_t2_21x21_adjacent_02",
           "width": 21,
           "height": 21,
-          "attempt_count": 55,
-          "mean_score": 20.62668287838472,
+          "attempt_count": 56,
+          "mean_score": 20.304698461905627,
           "median_score": 8.21917808219178,
           "p05_score": 0.0,
-          "p95_score": 71.70165037654216
+          "p95_score": 70.4734818138119
         },
         {
           "maze_id": "maze_t2_21x21_opposite_03",
           "width": 21,
           "height": 21,
-          "attempt_count": 62,
-          "mean_score": 24.557748683686373,
-          "median_score": 4.512073424411087,
+          "attempt_count": 63,
+          "mean_score": 24.167943149024687,
+          "median_score": 4.166666666666666,
           "p05_score": 0.0,
           "p95_score": 98.63013698630137
         },
@@ -2782,9 +2782,9 @@
           "maze_id": "maze_t2_21x21_same_05",
           "width": 21,
           "height": 21,
-          "attempt_count": 51,
-          "mean_score": 34.99120103228978,
-          "median_score": 21.978021978021978,
+          "attempt_count": 53,
+          "mean_score": 33.670778351826016,
+          "median_score": 18.681318681318682,
           "p05_score": 0.0,
           "p95_score": 100.0
         },
@@ -2792,11 +2792,11 @@
           "maze_id": "maze_t2_24x24_adjacent_01",
           "width": 24,
           "height": 24,
-          "attempt_count": 59,
-          "mean_score": 25.4015878298512,
+          "attempt_count": 61,
+          "mean_score": 25.474369033114954,
           "median_score": 8.264462809917356,
           "p05_score": 0.0,
-          "p95_score": 96.62353116168376
+          "p95_score": 96.3855421686747
         },
         {
           "maze_id": "maze_t2_24x24_adjacent_02",
